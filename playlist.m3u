@@ -12285,15 +12285,6 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -12546,6 +12537,9 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/e8633b619ace4f0e8d81301825643a2f/cfd4e877-7d5f-4277-aac8-61eded2fea88_thumb_001_HD.jpg",احمد علوی: مشکل اقتصاد ایران نه عملکرد رئیس بانک مرکزی، بلکه ساختار جمهوری اسلامی است
+https://daq1pvcuhj77l.cloudfront.net/1/e8633b619ace4f0e8d81301825643a2f/hls/cfd4e877-7d5f-4277-aac8-61eded2fea88.m3u8
+
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/42ede47dac3a475483c66c8b00f535b2/0d75a282-bfee-4348-a85a-7c933f32f2af_thumb_001_HD.jpg",احتمال دسترسی هکرها به بخش مدیریتی سامانه ابری نیروی هوایی آمریکا
 https://daq1pvcuhj77l.cloudfront.net/1/42ede47dac3a475483c66c8b00f535b2/hls/0d75a282-bfee-4348-a85a-7c933f32f2af.m3u8
 
@@ -12660,6 +12654,30 @@ https://daq1pvcuhj77l.cloudfront.net/1/845fb373c97242fa8c1708421fde2c82/hls/bd44
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/510bb6a1bfd84a28aa707d1eae7bc4f1/2f76c592-6a69-4b91-903f-5e6f261c85a0_thumb_001_HD.jpg",سرخط خبرهای شنبه ۷ آذر
 https://daq1pvcuhj77l.cloudfront.net/1/510bb6a1bfd84a28aa707d1eae7bc4f1/hls/2f76c592-6a69-4b91-903f-5e6f261c85a0.m3u8
 
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/62hsbpr9eoabkfh8/6c6a970tohdjt3f0.jpg",How to avoid falling victim to scammers using AI for holiday fakes
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49924765697_49924765771/49924765771/hf-uuid-07f7ba31-3c00-4b6b-b0e4-7d70ebf05b5e/49924765771_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/w63trwhof7eppgwy/uus8aeo06o95t44m.jpg",Houston weather: Nov. 28 overnight forecast
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49924705202_49924705288/49924705288/hf-uuid-2de632a3-8444-44ef-a7f9-02cd3966b546/49924705288_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/3r7n0ugi8h5lelb2/d1bygyrft2en86sl.jpg",The Drop - The Beatles, Ramones and more
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49903872305_49903872444/49903872444/hf-uuid-ec6d704b-89c9-447e-b5d1-187fc36ec661/49903872444_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/cwx31eogsb7g0na6/7cz9afc3f6cw4k1n.jpg",Houston weather: Nov 28 evening forecast
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49921252328_49921252472/49921252472/hf-uuid-15cc86e8-d9b8-44b7-8932-cf53deaba22e/49921252472_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/l0snsarysx7916hv/75rvzmhupff65yk4.jpg",Houston organization preps for holiday food demand
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49920990574_49920990876/49920990876/hf-uuid-7f50f4e1-8c82-4cf4-aa5a-88fd1953a582/49920990876_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/jd5oieanj3izmm1z/kxx3nqmfm18vlqc0.jpg",Thanksgiving Fruit Trifle Recipe | Family Feast
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49917698789_49917698943/49917698943/hf-uuid-fd5c4f10-3fe9-4ec1-835e-d54e0f732d21/49917698943_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/gaia6xocwwgzg0u9/ubdsb2rrwa1abl58.jpg",THE NOW with CRIS: Dress Up, Drink Up &amp; Glow Up 
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49903280853_49903280973/49903280973/hf-uuid-b5bb9683-84df-440b-afaf-d47d8ac97eef/49903280973_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1j9y6nzt6fk7pk40/25r32lw56gtz1ogx.jpg",Houston weather: Nov. 28 morning forecast
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49913152043_49913152162/49913152162/hf-uuid-82366be0-ba9f-4f48-be5e-077124a60ef3/49913152162_lowres.mp4
+
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/7fqy66wvcc2yo0vf/whqz2s16dp7q6hze.jpg",Harris County deputies continuing search for accused killer
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49906228477_49906228583/49906228583/hf-uuid-62e7eef7-3f70-4c86-a7c0-ec8c3d7079ea/49906228583_lowres.mp4
 
@@ -12767,9 +12785,6 @@ https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/5hnct4f29xuj0oby/m9inz534ey6aek4b.jpg",Kilmar Abrego Garcia self-deports to Spain
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49861199698_49861199840/49861199840/hf-uuid-c0c52a93-6d6d-4fd3-9667-a0dafc9ea665/49861199840_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ni4043rvtdt3nz4e/zc59yqheo8ir89yt.jpg",Thanksgiving Fruit Trifle Recipe | Family Feast
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49854984305_49858740740/49858740740/hf-uuid-c7971b7e-c9b0-40b4-8508-957a590967f9/49858740740_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/lhwn47o1f992z7qt/v3dm341gag94ggat.jpg",Thanksgiving Graham Cracker Brittle Recipe
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49855794326_49855794431/49855794431/hf-uuid-23f1ba7d-1133-4f3e-b225-69ba8e960d72/49855794431_lowres.mp4
@@ -13538,27 +13553,6 @@ https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_4954101
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/lhhb596l3vb5cxnn/qtf08q1bvxhw67pj.jpg",MSC Seascape incident: Viewer video captures Jason Leon Watford being removed from ship
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49539928815_49539928942/49539928942/hf-uuid-9c0e2ea8-86c5-4928-9040-6fc15066173e/49539928942_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/l4cpu931aop1e78y/670oxlvesrnxgm7g.jpg",Jason Leon Watford arrives at Galveston County Jail
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49538960502_49538960708/49538960708/hf-uuid-ef68784f-ee5e-4ee1-9dc8-872a4464f511/49538960708_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/fj80bpkb2yz1cx9k/pxrr73e50lovl688.jpg",Jackery Homepower 2000 Plus | Hurricane Gear Test
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49536199438_49536199536/49536199536/hf-uuid-b85cfe0f-5cfd-451f-a61e-34926d8cf960/49536199536_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/sr8bzeqdikrtsy58/hc1gror7pnguaoyi.jpg",Santiago Konortoff is 'Making the Grade' at The Woodlands High School
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49536090181_49536090309/49536090309/hf-uuid-8356677d-68d8-43a8-9b54-399ca095f26a/49536090309_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/l10pq40n9srpup7j/0k24el899trj16ob.jpg",Houston weather: Cool, cloudy Monday with rain chances
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49532146599_49532146687/49532146687/hf-uuid-76da9361-5010-4a66-8fee-54df907f6331/49532146687_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/a2rbhi0pnd177v9f/ugq2kjmpzuwfxpko.jpg",Houston weather: Nov. 8 overnight forecast
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49524841939_49524842075/49524842075/hf-uuid-b5219ba7-41b6-447b-81db-81144f755689/49524842075_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ki339czkcea0szzb/l1ycssz7tj4r3j3p.jpg",Lone Star Rally Crackdown: 200+ Arrests in Galveston
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49524484855_49524484991/49524484991/hf-uuid-c2657c1f-977c-4249-aff0-b0f9d575985a/49524484991_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9u64m8wvc7q62ck4/25903oa35xgidte4.jpg",Woman dies after jumping from moving car in DWI incident
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49524395588_49524395735/49524395735/hf-uuid-f9cdaf5f-9d5d-461b-b1ab-fb54acde7e2b/49524395735_lowres.mp4
 
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
@@ -14486,6 +14480,24 @@ https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/pla
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
+
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir@HD",RasoulallahTv (1080p)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir@HD",WiseHumanTv (1080p)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/aeS4Sjv.png" tvg-id="ICnet1.ca@SD",icnet 1
 #EXTVLCOPT:network-caching=2000
