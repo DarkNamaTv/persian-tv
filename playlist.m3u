@@ -12555,9 +12555,6 @@ https://daq1pvcuhj77l.cloudfront.net/1/3d7e370093124e659cac98a0d2059107/hls/c962
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/d054666d82cd402caf4a49872dfa7f7b/de527677-0edb-461a-a48c-c3448454e5d0_thumb_001_HD.jpg",موج مرگبار مسمومیت با الکل تقلبی در ۱۷ استان ایران؛ ۵۱ نفر جان باختند
 https://daq1pvcuhj77l.cloudfront.net/1/d054666d82cd402caf4a49872dfa7f7b/hls/de527677-0edb-461a-a48c-c3448454e5d0.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/b856579bd7e645b8ac6caad4483345cf/45156cbf-13d0-4d5a-a278-77480c5e8c87_thumb_001_HD.jpg",سناریونویسی مضحک «نظام» درباره اعتراضات احتمالی
-https://daq1pvcuhj77l.cloudfront.net/1/b856579bd7e645b8ac6caad4483345cf/hls/45156cbf-13d0-4d5a-a278-77480c5e8c87.m3u8
-
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/67faaf21254745919a77891d11be78bd/69246175-ffc2-428a-9b2d-dcc529f827f6_thumb_001_HD.jpg",فرزین ندیمی: سنتکام از مدتی پیش برای اقدام احتمالی علیه ایران آمادگی نظامی داشته است
 https://daq1pvcuhj77l.cloudfront.net/1/67faaf21254745919a77891d11be78bd/hls/69246175-ffc2-428a-9b2d-dcc529f827f6.m3u8
 
@@ -14519,6 +14516,15 @@ https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/pla
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
+
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir@HD",RasoulallahTv (1080p)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/aeS4Sjv.png" tvg-id="ICnet1.ca@SD",icnet 1
 #EXTVLCOPT:network-caching=2000
