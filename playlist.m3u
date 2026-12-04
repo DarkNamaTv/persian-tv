@@ -12285,6 +12285,15 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 
+#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
+
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -12537,7 +12546,40 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/859132f95e0b46118f6bc0560d13c0ce/9303b44f-0867-403e-9e52-493508c31366_thumb_001_HD.jpg",مقایسه آیزنکوت و نتانیاهو: آیا جنگ اجتناب ناپذیر است؟
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/088510d9f2d646d0a8e43eb5fe847bfa/0cf84da0-bf2b-4ed2-a922-1773b81f46fe_thumb_001_HD.jpg",گفت‌وگوی ویژه با ایال هولاتا
+https://daq1pvcuhj77l.cloudfront.net/1/088510d9f2d646d0a8e43eb5fe847bfa/hls/0cf84da0-bf2b-4ed2-a922-1773b81f46fe.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c8b0565a42234c11a7162ed328992b63/bc34b74d-8c36-4ae2-863c-3f66fa0e538c_thumb_001_HD.jpg",24 با فرداد فرحزاد
+https://daq1pvcuhj77l.cloudfront.net/1/c8b0565a42234c11a7162ed328992b63/hls/bc34b74d-8c36-4ae2-863c-3f66fa0e538c.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/3c3d40fb043247349ff178a1175ce7e5/62234821-d165-468d-9913-fdd1d057dc3a_thumb_001_HD.jpg",دومینو: تنگ‌تر شدن محاصره در زمین و دریا
+https://daq1pvcuhj77l.cloudfront.net/1/3c3d40fb043247349ff178a1175ce7e5/hls/62234821-d165-468d-9913-fdd1d057dc3a.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/e72e5caecba84cf5aa11cba0d6cd8b69/1b523ad6-a3bd-4b29-8e5a-0620627658b7_thumb_001_HD.jpg",حمله روسیه به مرکز خریدی در کی‌یف؛ چهار کشته و ۲۹ زخمی
+https://daq1pvcuhj77l.cloudfront.net/1/e72e5caecba84cf5aa11cba0d6cd8b69/hls/1b523ad6-a3bd-4b29-8e5a-0620627658b7.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/0077a37afde2467aa6d96960d9bacdb5/e0f453a6-f688-4bcc-94bd-e60ac1cbf081_thumb_001_HD.jpg",ترامپ: گزارش واشینگتن‌پست درباره تصمیم برای تغییر وزیر جنگ آمریکا بی‌اساس است
+https://daq1pvcuhj77l.cloudfront.net/1/0077a37afde2467aa6d96960d9bacdb5/hls/e0f453a6-f688-4bcc-94bd-e60ac1cbf081.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/64c94bdac9e841cebeeaa4f52e019092/ef88c637-a809-48c5-b9a7-10930de7ef8d_thumb_001_HD.jpg",ارتش اسرائیل از کشته شدن دو فرمانده شاخه نظامی حماس در غزه خبر داد
+https://daq1pvcuhj77l.cloudfront.net/1/64c94bdac9e841cebeeaa4f52e019092/hls/ef88c637-a809-48c5-b9a7-10930de7ef8d.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/4eff50dc6d12448190d10d35c16f4021/23627695-3540-4e58-a40c-cec4f39f179a_thumb_001_HD.jpg",ترامپ گزارش‌ها درباره تلاش برای یافتن جایگزین پیت هگست را رد کرد
+https://daq1pvcuhj77l.cloudfront.net/1/4eff50dc6d12448190d10d35c16f4021/hls/23627695-3540-4e58-a40c-cec4f39f179a.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/5caa8c224e9d4ef7855b6d85144d5999/fbe679a7-ef0c-4c2f-b9a0-f4cb2483d13f_thumb_001_HD.jpg",محمد از اراک: «من از شما سؤال دارم.»
+https://daq1pvcuhj77l.cloudfront.net/1/5caa8c224e9d4ef7855b6d85144d5999/hls/fbe679a7-ef0c-4c2f-b9a0-f4cb2483d13f.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/767be3155bf24ddb985deaf0d19050f7/2e78b26e-8031-4f86-8172-6e612313f86d_thumb_001_HD.jpg",استقلال ذوب‌آهن را در فولادشهر شکست داد و به رده سوم صعود کرد
+https://daq1pvcuhj77l.cloudfront.net/1/767be3155bf24ddb985deaf0d19050f7/hls/2e78b26e-8031-4f86-8172-6e612313f86d.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/ce6aead0ba57405e81ca10d143251604/34445bfc-f399-41ac-8e3c-74d79f933993_thumb_001_HD.jpg",اخبار عصرگاهی | پنجشنبه ۱۲ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/ce6aead0ba57405e81ca10d143251604/hls/34445bfc-f399-41ac-8e3c-74d79f933993.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/f1ff86e80cd74bca8c9a072ed829d2ea/451277cc-f866-438a-b472-7fa2967d4217_thumb_001_HD.jpg",جمشید برزگر: واشینگتن با ادامه محاصره دریایی به‌دنبال گرفتن امتیاز از جمهوری اسلامی است
+https://daq1pvcuhj77l.cloudfront.net/1/f1ff86e80cd74bca8c9a072ed829d2ea/hls/451277cc-f866-438a-b472-7fa2967d4217.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/859132f95e0b46118f6bc0560d13c0ce/9303b44f-0867-403e-9e52-493508c31366_thumb_001_HD.jpg",مقایسه آیزنکوت و نتانیاهو: آیا جنگ اجتناب‌ناپذیر است؟
 https://daq1pvcuhj77l.cloudfront.net/1/859132f95e0b46118f6bc0560d13c0ce/hls/9303b44f-0867-403e-9e52-493508c31366.m3u8
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/ccd02dbe66024f84b3665f94be83efb8/05ecc8f6-321a-4c14-8892-27cd880c0db3_thumb_001_HD.jpg",سرخط خبرهای پنج‌شنبه ۱۲ آذر
