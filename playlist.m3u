@@ -12537,6 +12537,24 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/30ca96895a134b27b75320466d4369b5/65c803f8-c087-412c-89b3-1a9c6ebfea3c_thumb_001_HD.jpg",اخبار شبانگاهی | یکشنبه ۱۵ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/30ca96895a134b27b75320466d4369b5/hls/65c803f8-c087-412c-89b3-1a9c6ebfea3c.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/8426ab5f529548ae958aac3ccfea68e9/401059a1-0328-47ac-8166-a0b4eaff222f_thumb_001_HD.jpg",محمد قائدی: پذیرش مسئولیت سرنگونی جنگنده آمریکایی می‌تواند به تشدید تنش با ترامپ منجر شود
+https://daq1pvcuhj77l.cloudfront.net/1/8426ab5f529548ae958aac3ccfea68e9/hls/401059a1-0328-47ac-8166-a0b4eaff222f.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/64b38cdd35644cc68e7ff0916036fdf7/731a8439-4a32-4a89-893b-3527306acee9_thumb_001_HD.jpg",روایت‌های متناقض درباره سقوط جنگنده آمریکایی در نزدیکی تنگه هرمز
+https://daq1pvcuhj77l.cloudfront.net/1/64b38cdd35644cc68e7ff0916036fdf7/hls/731a8439-4a32-4a89-893b-3527306acee9.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/438aee09bbb648c38df28df08880f79b/33f9ad9e-da51-4155-a16d-64bc83a8ace9_thumb_001_HD.jpg",سیاست با مراد ویسی: ۹ ماه در مخفیگاه؛ مجتبی رهبر قایم غایب
+https://daq1pvcuhj77l.cloudfront.net/1/438aee09bbb648c38df28df08880f79b/hls/33f9ad9e-da51-4155-a16d-64bc83a8ace9.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/52b4d171b61346dab838fabe62e97894/c8e49ebd-bac0-4ae4-83e6-c2abe12ea1e7_thumb_001_HD.jpg",سرخط خبرهای یکشنبه ۱۵ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/52b4d171b61346dab838fabe62e97894/hls/c8e49ebd-bac0-4ae4-83e6-c2abe12ea1e7.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/71f630a09570444ab9d2f496782c131c/d75d8f9b-765b-457f-8f32-95f436d0f118_thumb_001_HD.jpg",احمد علوی: زوال اقتصاد ایران، موقعیت ژئوپولیتیک جمهوری اسلامی را تضعیف می‌کند
+https://daq1pvcuhj77l.cloudfront.net/1/71f630a09570444ab9d2f496782c131c/hls/d75d8f9b-765b-457f-8f32-95f436d0f118.m3u8
+
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/5be54d2fb677465cb82149dc39025755/37792a71-3d61-4edf-811a-b9df7fa1f3aa_thumb_001_HD.jpg",علیرضا نوری‌زاده: حزب‌الله در بن‌بست قرار گرفته و در پایان این بازی شکست خورده است
 https://daq1pvcuhj77l.cloudfront.net/1/5be54d2fb677465cb82149dc39025755/hls/37792a71-3d61-4edf-811a-b9df7fa1f3aa.m3u8
 
@@ -12671,6 +12689,33 @@ https://daq1pvcuhj77l.cloudfront.net/1/dab207fb6a01450a8369d9ef222b04de/hls/8a2e
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/44d31c5f01664eed882d8a52f37a7dfd/d7349b52-0571-474a-9dfb-8805a1126a8c_thumb_001_HD.jpg",سرخط خبرهای شنبه ۱۴ آذر
 https://daq1pvcuhj77l.cloudfront.net/1/44d31c5f01664eed882d8a52f37a7dfd/hls/d7349b52-0571-474a-9dfb-8805a1126a8c.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/exu13g4c8md7ugnt/rwqjkfe8tckcs7kb.jpg",Houston weather: Dec. 5 overnight forecast 
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50066099852_50066100498/50066100498/hf-uuid-fa23a992-8eb1-468d-9471-5e5e634d4a3b/50066100498_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/o0xzxsvf1rr7osx4/f0cs4x1p4qxan3rw.jpg",Reported shooting at Deerbrook Mall prompts heavy police presence
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50065531239_50065531447/50065531447/hf-uuid-c85e92af-1898-4482-992e-43568b98162e/50065531447_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/sdy9d2lemvoe3cdd/xappges05aisv7rr.jpg",Houston weather: Sunday morning rain, cooler temps after
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50063462359_50063462505/50063462505/hf-uuid-71928c14-2aeb-4ac9-b661-75143c4953b9/50063462505_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/o6dfkh5xdk9ju3i8/pu2m6vzo825nh7t4.jpg",Teddy bears prepped for hospital patients
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50063395413_50063395629/50063395629/hf-uuid-8c40cb7a-2726-4d8b-a811-7a1505747ad6/50063395629_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/na1lbc3ymkib42fc/i0wn9urqkq2nd69k.jpg",Fort Hood victims and families speak after Hasan's execution
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50062529485_50062529587/50062529587/hf-uuid-0e433e2b-e455-4a92-be08-8e32b5610c68/50062529587_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/8jqxq94on8gg0y3f/m28r6mq0o2mnvyvq.jpg",The Drop - Dug Pinnick, Rammstein and more
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50047268262_50047268457/50047268457/hf-uuid-fb3f7f49-6690-4e35-8e39-123aaed14992/50047268457_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ae3n85afkdojzy8v/o66bf3zyy4c6fjq2.jpg",Communities rally for deputies shot in hostage scene
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50062455465_50062455656/50062455656/hf-uuid-bed54084-7069-4d04-a301-128488bd8dac/50062455656_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/okq2o9kbazfcsw1x/xgl26cv791key70k.jpg",Media witnesses recount Hasan's execution
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50059980530_50059980646/50059980646/hf-uuid-2c3cb28e-bf31-4745-9485-84ac47b1de7d/50059980646_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1u550091rfyrbwd2/0mllffbfeu7u158w.jpg",Houston weather: Weekend storm chances
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50056446965_50056447069/50056447069/hf-uuid-85469172-5f99-4ef6-9f52-2869e2f9f0ee/50056447069_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/r6uxbnhnrhw7ehkb/jhjnpw9sh3d6thl4.jpg",Talkin Houston Sports: Texans fighting to stay in the playoff hunt
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50045552332_50045552444/50045552444/hf-uuid-8f8a9ec7-25b7-4574-94fa-86a94c1422ce/50045552444_lowres.mp4
@@ -13544,33 +13589,6 @@ https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_4966112
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ajhsogc2qn6u0m6q/kwa2e63c2wel3nj6.jpg",Could Texans get $1,500? | What's Your Point?
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49660603724_49660603870/49660603870/hf-uuid-a6cbf633-1ab3-463e-ad5d-2262a804f263/49660603870_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/e1y9gybk7h10ajd1/x0yhm6z13tjl7mpz.jpg",The future of Texas border operations | What's Your Point?
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49660419473_49660419662/49660419662/hf-uuid-0b3e4757-059a-4b57-84d8-507a7e94b239/49660419662_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/gb006mgxm69l9j6i/gbp1mhm6s1e9d5jp.jpg",Texas' Dan Patrick speaks on GOP losses | What's Your Point?
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49660303593_49660303689/49660303689/hf-uuid-8fe69f38-cf80-48b8-b4b1-6a1401f1d9e7/49660303689_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/4m8zcxdrt8t1x0r5/6nwl73l480bko6yd.jpg",Reflecting on Texas' blue wave | What's Your Point?
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49659880887_49659881030/49659881030/hf-uuid-3facaf6a-d709-41de-a6ba-e783d2d32e80/49659881030_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9m6z2o8efqnilaqg/rqybax42uaw26tph.jpg",Houston weather: Sunday afternoon update on rain conditions
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49659523980_49659524086/49659524086/hf-uuid-c24ad367-6728-4ba7-9619-9838c279c34a/49659524086_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1y05xohasidhk1qx/smm12cudxzpiat3c.jpg",Blue wave aftermath: $1.5K promise, Operation Lone Star, and more | What's Your Point?
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49659059837_49659059995/49659059995/hf-uuid-ec8f230e-c13d-40b9-8d0a-dcca73274825/49659059995_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1hpej5e3tlhgjl8x/k799yqrl0dxjxxeb.jpg",Houston weather: Nov. 15 morning forecast
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49652791045_49652791228/49652791228/hf-uuid-f285be93-0c15-427a-8ee7-614306d2ebd1/49652791228_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/90ux5u542l800leh/cjyzqpq9cmo9rd5h.jpg",Houston Texans Injury Report: Nov 15, 2026
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49652297435_49652297591/49652297591/hf-uuid-abc6be34-9ea8-4a28-9cb0-7c84561a734f/49652297591_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/vvp3cn63meub5kpi/o4bl2e2dmhlyv8y4.jpg",Houston weather: Sunday storm timeline as of Saturday evening
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49641975198_49641975375/49641975375/hf-uuid-6bdb5ee0-c9de-4f72-b4e6-a4023c7b4090/49641975375_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/nu512fez7s7ht9md/sph0bl4km2wz8bnk.jpg",FAA ground stop aftermath impacts Houston airports
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49641891148_49641891331/49641891331/hf-uuid-eb4d90d1-65a7-4c5b-90a0-e5c8e444e917/49641891331_lowres.mp4
 
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
@@ -14516,6 +14534,24 @@ https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/pla
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
+
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir@HD",RasoulallahTv (1080p)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir@HD",WiseHumanTv (1080p)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/aeS4Sjv.png" tvg-id="ICnet1.ca@SD",icnet 1
 #EXTVLCOPT:network-caching=2000
