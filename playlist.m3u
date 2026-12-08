@@ -12492,15 +12492,6 @@ https://hls.sunmusic.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://media.boni-records.com/index.m3u8
 
-#EXTINF:-1 group-title="🎵 موسیقی" tvg-logo="https://i.imgur.com/E65GQN9.png",DELUXE MUSIC
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-
 #EXTINF:-1 group-title="🎵 موسیقی" tvg-logo="",DELUXE MUSIC DANCE BY KONTOR
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -12528,8 +12519,17 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/508c914b563d4bd8841ce89c7c2649c8/91fc023d-bf9e-4ef5-bb8f-68d0bdbf934e_thumb_001_HD.jpg",رقیه رضایی: فشار بین‌المللی برای افزایش هزینه اعدام‌ها برای جمهوری اسلامی باید ادامه یابد
+https://daq1pvcuhj77l.cloudfront.net/1/508c914b563d4bd8841ce89c7c2649c8/hls/91fc023d-bf9e-4ef5-bb8f-68d0bdbf934e.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/97ef708afe93460cbfc7b26201924c92/66c5d12a-75e5-4172-b937-2fa3811fcecc_thumb_001_HD.jpg",شهرام خلدی: حمایت آیزنکوت از حمله به جمهوری اسلامی با هدف مهار اختلافات داخلی است
+https://daq1pvcuhj77l.cloudfront.net/1/97ef708afe93460cbfc7b26201924c92/hls/66c5d12a-75e5-4172-b937-2fa3811fcecc.m3u8
+
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/19b1061803d4405993764fd3c9c025db/4edab5cc-3389-4937-bfa8-43a80558aa82_thumb_001_HD.jpg",اختلاف بر سر ادامه جنگ با جمهوری اسلامی، مانع توافق بودجه‌ای در کنگره آمریکا
 https://daq1pvcuhj77l.cloudfront.net/1/19b1061803d4405993764fd3c9c025db/hls/4edab5cc-3389-4937-bfa8-43a80558aa82.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/18c7ccd84f96488da1a34941a21e9cf2/e1ef359b-2809-4052-b227-70cfb39c4c34_thumb_001_HD.jpg",اخبار شبانگاهی سه‌شنبه ۱۷ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/18c7ccd84f96488da1a34941a21e9cf2/hls/e1ef359b-2809-4052-b227-70cfb39c4c34.m3u8
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/876cff59e8594ed8874e60699d7960ad/66ac4a0b-2337-423b-b79a-7d4187bfafd8_thumb_001_HD.jpg",گواهینامهٔ موتور زنان؛ حق برابر یا آزادی مشروط؟
 https://daq1pvcuhj77l.cloudfront.net/1/876cff59e8594ed8874e60699d7960ad/hls/66ac4a0b-2337-423b-b79a-7d4187bfafd8.m3u8
@@ -14447,15 +14447,6 @@ https://slonehls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://sltwohls.wns.live/hls/stream.m3u8
-
-#EXTINF:-1 group-title="ایران" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-id="PooyaTV.ir@SD",Pooya TV
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/LctanF8.png" tvg-id="AFNTV.ir@SD",AFN TV (720p)
 #EXTVLCOPT:network-caching=2000
