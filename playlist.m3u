@@ -1296,155 +1296,152 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a2acf9d1127944febdf350d7427e5fa6/0a4af6c5-192f-4476-8042-16e5b0d2d589_thumb_001_HD.jpg",اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
-https://daq1pvcuhj77l.cloudfront.net/1/a2acf9d1127944febdf350d7427e5fa6/hls/0a4af6c5-192f-4476-8042-16e5b0d2d589.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/f8a4a0f16ca148c6b55dc3ce0722eee4/d14e7341-7679-4350-b9be-a34cea58760b_thumb_001_HD.jpg",تبادل هزار اسیر جنگی میان روسیه و اوکراین هم‌زمان با توافق آتش‌بس کریسمس
+https://daq1pvcuhj77l.cloudfront.net/1/f8a4a0f16ca148c6b55dc3ce0722eee4/hls/d14e7341-7679-4350-b9be-a34cea58760b.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/eab430f6ea1f4cacbc98f1f9f485568d/49e93b17-0efe-44b9-9fa9-3877a4d47e69_thumb_001_HD.jpg",توافق آمریکا و عربستان برای خرید ۴۸ جنگنده اف-۳۵
-https://daq1pvcuhj77l.cloudfront.net/1/eab430f6ea1f4cacbc98f1f9f485568d/hls/49e93b17-0efe-44b9-9fa9-3877a4d47e69.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/25defd9668364e7eb91d153944fdab93/6332eaaf-18ee-4ede-9f5f-eb814395ed98_thumb_001_HD.jpg",افزایش ۶۰ درصدی حقوق کارکنان در برابر تورم ۹۱ درصدی و گرانی اقلام خوراکی
+https://daq1pvcuhj77l.cloudfront.net/1/25defd9668364e7eb91d153944fdab93/hls/6332eaaf-18ee-4ede-9f5f-eb814395ed98.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/12d0536b79704d54bca4d70cb3aca910/177f579c-52fe-44aa-95d9-7ea11d0d1927_thumb_001_HD.jpg",کابینه امنیتی اسرائیل در آستانه دیدار آیزنکوت و ترامپ تشکیل جلسه می‌دهد
-https://daq1pvcuhj77l.cloudfront.net/1/12d0536b79704d54bca4d70cb3aca910/hls/177f579c-52fe-44aa-95d9-7ea11d0d1927.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/bbb8ac0938904f4784d43c326fe7d301/0fc7e33e-30ca-4252-95a1-d389cad0033e_thumb_001_HD.jpg",مصاحبه اختصاصی ایران‌اینترنشنال با تامی پیگوت، سخنگوی وزارت خارجه آمریکا
+https://daq1pvcuhj77l.cloudfront.net/1/bbb8ac0938904f4784d43c326fe7d301/hls/0fc7e33e-30ca-4252-95a1-d389cad0033e.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/64149f016f244b45baf5e90e787e467f/076df2c9-164d-4efa-bd5d-fb6a132ac9bb_thumb_001_HD.jpg",جمهوری اسلامی و امنیت تنگه هرمز در کانون نشست گروه ۲۰
-https://daq1pvcuhj77l.cloudfront.net/1/64149f016f244b45baf5e90e787e467f/hls/076df2c9-164d-4efa-bd5d-fb6a132ac9bb.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/f09d8d59f7bb417280ab3d006bdc07f8/3d46a41c-973f-4ddf-9762-a0fae09f518d_thumb_001_HD.jpg",سرخط خبرهای چهارشنبه ۲۵ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/f09d8d59f7bb417280ab3d006bdc07f8/hls/3d46a41c-973f-4ddf-9762-a0fae09f518d.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/0ef8e005a7a64dd4b91c8ed1b318d015/c0b318de-0a93-4c95-a959-26cb18d1da83_thumb_001_HD.jpg",بن‌بست مذاکرات آمریکا و چین بر سر هوش مصنوعی
-https://daq1pvcuhj77l.cloudfront.net/1/0ef8e005a7a64dd4b91c8ed1b318d015/hls/c0b318de-0a93-4c95-a959-26cb18d1da83.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/decde318a74146b983593e975f080bd0/ff6bf55b-40eb-4eaa-a210-8ab7974a3eca_thumb_001_HD.jpg",مئیر جاودان‌فر: دولت آیزنکوت به‌دنبال ادامه فشار بر جمهوری اسلامی بدون آغاز جنگ است
+https://daq1pvcuhj77l.cloudfront.net/1/decde318a74146b983593e975f080bd0/hls/ff6bf55b-40eb-4eaa-a210-8ab7974a3eca.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/dd3734a51bca4dd3bd55bf23041e34f0/30b3cf95-a766-4737-8adf-cfb45a1c6b5d_thumb_001_HD.jpg",احتمال حمله دوباره آمریکا و اسرائیل به جمهوری اسلامی
-https://daq1pvcuhj77l.cloudfront.net/1/dd3734a51bca4dd3bd55bf23041e34f0/hls/30b3cf95-a766-4737-8adf-cfb45a1c6b5d.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/95e373ee9eeb4506813f8f824a823d37/4fc8afac-53c5-4152-9ce1-e49d38baeb32_thumb_001_HD.jpg",ابراهیم روشندل: مهار ژئواکونومیک جمهوری اسلامی محور نشست گروه ۲۰ است
+https://daq1pvcuhj77l.cloudfront.net/1/95e373ee9eeb4506813f8f824a823d37/hls/4fc8afac-53c5-4152-9ce1-e49d38baeb32.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/2e806da1f8d84162aff408a7cb13a9ce/983baddb-c0e8-4a31-839b-00b2df37edfb_thumb_001_HD.jpg",چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
-https://daq1pvcuhj77l.cloudfront.net/1/2e806da1f8d84162aff408a7cb13a9ce/hls/983baddb-c0e8-4a31-839b-00b2df37edfb.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/90d1ce62c9da4d599a834f2e970d5f9e/367f398f-7ef3-4f79-bfcf-90694399b006_thumb_001_HD.jpg",گفت‌وگوی ویژه با امیلی شریدر، روزنامه‌نگار اسرائیلی-آمریکایی
+https://daq1pvcuhj77l.cloudfront.net/1/90d1ce62c9da4d599a834f2e970d5f9e/hls/367f398f-7ef3-4f79-bfcf-90694399b006.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/b5fc9fa277ec4091a98452c1d3260cab/402bd78b-4368-4ae9-8127-58162260b38a_thumb_001_HD.jpg",24 با فرداد فرحزاد
-https://daq1pvcuhj77l.cloudfront.net/1/b5fc9fa277ec4091a98452c1d3260cab/hls/402bd78b-4368-4ae9-8127-58162260b38a.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/dcbd1f6c5b8745af8b8834feb5e02dbc/052919ef-06bc-48f5-8a17-a4c17befc360_thumb_001_HD.jpg",چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+https://daq1pvcuhj77l.cloudfront.net/1/dcbd1f6c5b8745af8b8834feb5e02dbc/hls/052919ef-06bc-48f5-8a17-a4c17befc360.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/ce3738daada84e45b320f8d789de22c7/b336261d-4737-421e-8561-04b2ddeb57b1_thumb_001_HD.jpg",پشت پرده طرح ناکام حمله به پایگاه نظامی آمریکا در بریتانیا
-https://daq1pvcuhj77l.cloudfront.net/1/ce3738daada84e45b320f8d789de22c7/hls/b336261d-4737-421e-8561-04b2ddeb57b1.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/008a3d39b30d477d8dcf85db3fe23d9b/21a7f5a3-8ef3-4fe6-abc8-a42ceb3e703d_thumb_001_HD.jpg",۲۴ با فرداد فرحزاد
+https://daq1pvcuhj77l.cloudfront.net/1/008a3d39b30d477d8dcf85db3fe23d9b/hls/21a7f5a3-8ef3-4fe6-abc8-a42ceb3e703d.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/403cab022e384108a3344189fa79903c/a38f9157-b57a-473d-96b3-134b23b3de26_thumb_001_HD.jpg",آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
-https://daq1pvcuhj77l.cloudfront.net/1/403cab022e384108a3344189fa79903c/hls/a38f9157-b57a-473d-96b3-134b23b3de26.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/56c2cac3bf1744f2b9715fe05c2cfade/3b363b27-5a52-4393-ae61-fe6763d61ca3_thumb_001_HD.jpg",تشدید حملات دریایی جمهوری اسلامی؛ نفتکش‌ها زیر آتش، جریان نفت همچنان برقرار
+https://daq1pvcuhj77l.cloudfront.net/1/56c2cac3bf1744f2b9715fe05c2cfade/hls/3b363b27-5a52-4393-ae61-fe6763d61ca3.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c2cdb107c29f4c91a05f37b6031d5942/6cdd1903-68dc-4831-8e84-298b990d2f84_thumb_001_HD.jpg",جابر رجبی: مجتبی خامنه‌ای می‌خواهد وابستگی حکومت به حوزه‌های علمیه را کاهش دهد
-https://daq1pvcuhj77l.cloudfront.net/1/c2cdb107c29f4c91a05f37b6031d5942/hls/6cdd1903-68dc-4831-8e84-298b990d2f84.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/963977a9c0f24911ae74128a909c573b/1da5ee4b-ba44-449e-81b9-66efea3aa79e_thumb_001_HD.jpg",طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+https://daq1pvcuhj77l.cloudfront.net/1/963977a9c0f24911ae74128a909c573b/hls/1da5ee4b-ba44-449e-81b9-66efea3aa79e.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/9d5f6c437713402eb2cb54c318f09d9c/a7f381bc-7dc4-43e2-a57e-a1b619009812_thumb_001_HD.jpg",محمد قائدی: توافق ایران و آمریکا دور از دسترس و احتمال حمله دوباره پس از کریسمس وجود دارد
-https://daq1pvcuhj77l.cloudfront.net/1/9d5f6c437713402eb2cb54c318f09d9c/hls/a7f381bc-7dc4-43e2-a57e-a1b619009812.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6ffa5f9f68e5498ea6fbfdc884d9c8e2/72323d18-8683-4232-b4c7-52f073f3ba2d_thumb_001_HD.jpg",ممنوعیت تولید و فروش طلا با نشان شیر و خورشید در تهران
+https://daq1pvcuhj77l.cloudfront.net/1/6ffa5f9f68e5498ea6fbfdc884d9c8e2/hls/72323d18-8683-4232-b4c7-52f073f3ba2d.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c5dcd9869ef94235856d9f8e1d9f54cf/4ddec2eb-a67b-4c74-9233-678f30ab3681_thumb_001_HD.jpg",تیتراول با نیوشا صارمی، دوشنبه ۲۳ آذر
-https://daq1pvcuhj77l.cloudfront.net/1/c5dcd9869ef94235856d9f8e1d9f54cf/hls/4ddec2eb-a67b-4c74-9233-678f30ab3681.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/0ca0158b00204016984a673f22b81c34/34771407-5b90-4f20-91a3-0df16d9f5fc6_thumb_001_HD.jpg",بهنام طالب‌لو: سیاست نه جنگ و نه صلح آمریکا در قبال جمهوری اسلامی گسترش یافته است
+https://daq1pvcuhj77l.cloudfront.net/1/0ca0158b00204016984a673f22b81c34/hls/34771407-5b90-4f20-91a3-0df16d9f5fc6.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/3f166f5eb2f949e8a7ed779f551e75c2/15c93c42-95c2-442c-b2f8-d7fad75ed4eb_thumb_001_HD.jpg",گزارش روز با مجتبا پورمحسن: آمریکا و اسرائیل در پی جنگ بدون سرنگونی رژیم
-https://daq1pvcuhj77l.cloudfront.net/1/3f166f5eb2f949e8a7ed779f551e75c2/hls/15c93c42-95c2-442c-b2f8-d7fad75ed4eb.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/ff20a9d213ce4b51bf6035dc639cee28/d3486c9f-c771-4ffb-a6f7-2240e989bf65_thumb_001_HD.jpg",تیتر اول با نیوشا صارمی، سه‌شنبه ۲۴ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/ff20a9d213ce4b51bf6035dc639cee28/hls/d3486c9f-c771-4ffb-a6f7-2240e989bf65.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/10013ec9bff94ee3912b922963372abe/408b7089-4014-40ce-ab55-d3f19eb6dd26_thumb_001_HD.jpg",آمریکا و اسرائیل به دنبال جنگ بدون سرنگونی رژیم؛ هشدار اژه‌ای درباره احتمال شورش مردم
-https://daq1pvcuhj77l.cloudfront.net/1/10013ec9bff94ee3912b922963372abe/hls/408b7089-4014-40ce-ab55-d3f19eb6dd26.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/7cd07d4321144a45a60ce79d8a9f7477/ef4f350c-328b-4227-a377-bd926597250d_thumb_001_HD.jpg",گزارش روز با مجتبا پورمحسن: سیاست جدید ترامپ: پایان جنگ با حمله دوباره به ایران
+https://daq1pvcuhj77l.cloudfront.net/1/7cd07d4321144a45a60ce79d8a9f7477/hls/ef4f350c-328b-4227-a377-bd926597250d.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6c56f9f128fc4ed99ba07340ea9d412e/bd9879aa-7697-44c9-b9ca-cb725c3dbef5_thumb_001_HD.jpg",موج فراگیر گرانی مواد غذایی و جهش ساعتی قیمت گوشت قرمز
-https://daq1pvcuhj77l.cloudfront.net/1/6c56f9f128fc4ed99ba07340ea9d412e/hls/bd9879aa-7697-44c9-b9ca-cb725c3dbef5.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/be01c4e77ee9402b874106f75cf6fc79/b813943f-4277-4496-99ca-bc53c43c87c5_thumb_001_HD.jpg",ترامپ در پی پایان جنگ با حمله دوباره به ایران؛ تهران به فکر حمله پیش‌دستانه به اسرائیل
+https://daq1pvcuhj77l.cloudfront.net/1/be01c4e77ee9402b874106f75cf6fc79/hls/b813943f-4277-4496-99ca-bc53c43c87c5.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/70e4c87c88bc47ef81623c863e1fcf98/871857d9-9d40-4fd2-8857-67469f033304_thumb_001_HD.jpg",آغاز تحقیق درباره شکست امنیتی هفتم اکتبر در اسرائیل
-https://daq1pvcuhj77l.cloudfront.net/1/70e4c87c88bc47ef81623c863e1fcf98/hls/871857d9-9d40-4fd2-8857-67469f033304.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/cc30c40d1f224ed4bafc4d4d71da90c8/64dd81d9-c408-4ec3-a935-4fd48c1192e5_thumb_001_HD.jpg",دومین روز نشست گروه ۲۰؛ تمرکز بر انرژی، هوش مصنوعی و تجارت
+https://daq1pvcuhj77l.cloudfront.net/1/cc30c40d1f224ed4bafc4d4d71da90c8/hls/64dd81d9-c408-4ec3-a935-4fd48c1192e5.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a4e04e03f47f460ab375e334dc637293/2e89b8d8-b0f5-480f-9b93-53268af787fe_thumb_001_HD.jpg",روایت مخاطبان ایران‌اینترنشنال از ناکافی بودن کمک‌معیشت سه میلیون تومانی دولت
-https://daq1pvcuhj77l.cloudfront.net/1/a4e04e03f47f460ab375e334dc637293/hls/2e89b8d8-b0f5-480f-9b93-53268af787fe.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/50374fc674ef4fbba5cdfbcb64b249bc/c51ed35e-a47f-442b-87d2-44e509fcc197_thumb_001_HD.jpg",مخالفت استانداری آذربایجان شرقی با تغییر مالکیت باشگاه تراکتور
+https://daq1pvcuhj77l.cloudfront.net/1/50374fc674ef4fbba5cdfbcb64b249bc/hls/c51ed35e-a47f-442b-87d2-44e509fcc197.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/e84be87e70324440a048e9155ca5605d/7c9a0e4f-f318-4d7b-9c9e-2ddadffd4139_thumb_001_HD.jpg",اخبار عصرگاهی | دوشنبه ۲۳ آذر
-https://daq1pvcuhj77l.cloudfront.net/1/e84be87e70324440a048e9155ca5605d/hls/7c9a0e4f-f318-4d7b-9c9e-2ddadffd4139.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/768b643f019443ccaa80a773545ec7a9/8e4d0e5f-dfce-4bab-b935-bccc91675d0d_thumb_001_HD.jpg",جنگ ایران و پیامدهای اقتصادی آن در نشست سران گروه ۲۰
+https://daq1pvcuhj77l.cloudfront.net/1/768b643f019443ccaa80a773545ec7a9/hls/8e4d0e5f-dfce-4bab-b935-bccc91675d0d.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6d5422dc3dae4c57b5401fe100423fed/ae733544-048f-4a5a-8e36-1119218fc009_thumb_001_HD.jpg",اختلافات تجاری و جنگ اوکراین در دستور کار نشست گروه ۲۰ قرار گرفت
-https://daq1pvcuhj77l.cloudfront.net/1/6d5422dc3dae4c57b5401fe100423fed/hls/ae733544-048f-4a5a-8e36-1119218fc009.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/54e5ac34910e416ca4a8401277a46c7c/c6c15be3-502b-4653-b6cf-bffa9e5b988d_thumb_001_HD.jpg",اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/54e5ac34910e416ca4a8401277a46c7c/hls/c6c15be3-502b-4653-b6cf-bffa9e5b988d.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/0d7aa6544e534a3eabf3d63c32a17496/2b82a23d-9248-4a0f-9c30-7d83a847f0eb_thumb_001_HD.jpg",چهاردهمین روز اعتراضات نیروهای حزب‌الله علیه دولت لبنان
-https://daq1pvcuhj77l.cloudfront.net/1/0d7aa6544e534a3eabf3d63c32a17496/hls/2b82a23d-9248-4a0f-9c30-7d83a847f0eb.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/4b7d3d35a22e4cd18d0293aa913092c9/118ae226-65ce-4d3d-bc13-e4303bdad7ae_thumb_001_HD.jpg",افزایش احتمال ازسرگیری مذاکرات امنیتی سوریه و اسرائیل
+https://daq1pvcuhj77l.cloudfront.net/1/4b7d3d35a22e4cd18d0293aa913092c9/hls/118ae226-65ce-4d3d-bc13-e4303bdad7ae.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/73111921c20c4fe7adad35b9af243c7c/edb3664f-9cce-4297-a0c6-b22f8a5208c5_thumb_001_HD.jpg",سرخط خبرهای دوشنبه ۲۳ آذر
-https://daq1pvcuhj77l.cloudfront.net/1/73111921c20c4fe7adad35b9af243c7c/hls/edb3664f-9cce-4297-a0c6-b22f8a5208c5.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/cf300c73f3b7428a8997ccdb048d3fcf/0d27b99a-ba33-405d-ba1e-59ca64746cba_thumb_001_HD.jpg",دور تازه تهدیدهای جمهوری اسلامی علیه آمریکا و اسرائیل
+https://daq1pvcuhj77l.cloudfront.net/1/cf300c73f3b7428a8997ccdb048d3fcf/hls/0d27b99a-ba33-405d-ba1e-59ca64746cba.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/5e726e5c03234722a0e47df54ce7f067/81ddbb0c-818f-4af6-b47e-7f592a38c702_thumb_001_HD.jpg",تحریم‌های جدید اتحادیه اروپا علیه سه فرمانده و یک گروه سایبری سپاه پاسداران
-https://daq1pvcuhj77l.cloudfront.net/1/5e726e5c03234722a0e47df54ce7f067/hls/81ddbb0c-818f-4af6-b47e-7f592a38c702.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6f2cb9ab1c6947d3babcad92bac82295/af5a7e42-c63a-4b31-834f-b41abc811a0e_thumb_001_HD.jpg",گفت‌وگوی ویژه با حسین عبدالحسین، پژوهشگر بنیاد دفاع از دموکراسی‌ها
+https://daq1pvcuhj77l.cloudfront.net/1/6f2cb9ab1c6947d3babcad92bac82295/hls/af5a7e42-c63a-4b31-834f-b41abc811a0e.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/759484a1cc2a49de856f54f60f552bdf/0fdc4b40-7e37-4878-892d-06a1806314e1_thumb_001_HD.jpg",جنگ‌های اوکراین و ایران در کانون رایزنی‌های نشست گروه ۲۰
-https://daq1pvcuhj77l.cloudfront.net/1/759484a1cc2a49de856f54f60f552bdf/hls/0fdc4b40-7e37-4878-892d-06a1806314e1.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/d22c6da847074b1bbb1814805dcaa7c8/c149e47f-ade6-4216-aeb3-ea57bc1f7a34_thumb_001_HD.jpg",کالاس: همکاری جمهوری اسلامی و روسیه امنیت اروپا و اسرائیل را تهدید می‌کند
+https://daq1pvcuhj77l.cloudfront.net/1/d22c6da847074b1bbb1814805dcaa7c8/hls/c149e47f-ade6-4216-aeb3-ea57bc1f7a34.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/292e27dd23624754a2475dac886b1afc/12d2aa8a-41d8-4c8c-b0d5-014262246a4f_thumb_001_HD.jpg",سپاه پاسداران پایگاه علی‌السالم کویت را هدف حمله موشکی و پهپادی قرار داد
-https://daq1pvcuhj77l.cloudfront.net/1/292e27dd23624754a2475dac886b1afc/hls/12d2aa8a-41d8-4c8c-b0d5-014262246a4f.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/e8ac2e1c6f3d4b89adb5a27dc9f200de/b8990b14-3eb2-457d-afd4-56a0e4ff8744_thumb_001_HD.jpg",سرخط خبرهای سه‌شنبه ۲۴ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/e8ac2e1c6f3d4b89adb5a27dc9f200de/hls/b8990b14-3eb2-457d-afd4-56a0e4ff8744.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/7c8dc3f715ae46f8bab89894d083a20f/19085640-e6e9-417d-91a0-9e9d497344a5_thumb_001_HD.jpg",انتقاد پزشکیان از مصرف بالای گاز به‌جای پاسخ‌گویی درباره بحران انرژی
-https://daq1pvcuhj77l.cloudfront.net/1/7c8dc3f715ae46f8bab89894d083a20f/hls/19085640-e6e9-417d-91a0-9e9d497344a5.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/f77b85096d66417d92af13a3df68a7c5/0b78066c-d326-498a-bdbb-1b91e1b2fed7_thumb_001_HD.jpg",واکنش شهروندان به اظهارات پزشکیان درباره مصرف گاز در ایران
+https://daq1pvcuhj77l.cloudfront.net/1/f77b85096d66417d92af13a3df68a7c5/hls/0b78066c-d326-498a-bdbb-1b91e1b2fed7.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/f65029dcae9a4892b049d48d7f841949/6626657a-461a-4f9d-92ce-2466dcf4cb21_thumb_001_HD.jpg",علیرضا دبیر به‌دلیل هل دادن نمایندگان داوری ۱۲ ماه محروم شد
-https://daq1pvcuhj77l.cloudfront.net/1/f65029dcae9a4892b049d48d7f841949/hls/6626657a-461a-4f9d-92ce-2466dcf4cb21.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/44ef3eb92cfd4d56b2fcdce1e9049541/1639996e-899f-452d-ac40-4d607493b0bc_thumb_001_HD.jpg",اهدای جایزه ساخاروف در استراسبورگ؛ دو خواهر ایرانی در میان نامزدهای نهایی
+https://daq1pvcuhj77l.cloudfront.net/1/44ef3eb92cfd4d56b2fcdce1e9049541/hls/1639996e-899f-452d-ac40-4d607493b0bc.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/736cafc849e24a1ba23045a963cc962d/4f8eaad1-2d88-4791-b561-7ed84d58e64f_thumb_001_HD.jpg",بابک خطی: آمار واقعی مرگ بر اثر آنفولانزا بیش از آمار رسمی است
-https://daq1pvcuhj77l.cloudfront.net/1/736cafc849e24a1ba23045a963cc962d/hls/4f8eaad1-2d88-4791-b561-7ed84d58e64f.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6e84dc70ce1d45619059c98190c139e1/f4e29aa7-3670-4ef6-9fac-40d23eee2b49_thumb_001_HD.jpg",مروری بر روزنامه‌های ایران سه‌شنبه ۲۴ آذر، با مجتبی هاشمی
+https://daq1pvcuhj77l.cloudfront.net/1/6e84dc70ce1d45619059c98190c139e1/hls/f4e29aa7-3670-4ef6-9fac-40d23eee2b49.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/71267bd92b4644a5a402c6732a6a3c67/6265190a-7462-443a-85bd-bb5deec9b1c2_thumb_001_HD.jpg", تحریم‌های جدید اتحادیه اروپا علیه جمهوری اسلامی
-https://daq1pvcuhj77l.cloudfront.net/1/71267bd92b4644a5a402c6732a6a3c67/hls/6265190a-7462-443a-85bd-bb5deec9b1c2.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/846268528730440fa27a6558196529a1/6eb0d216-d1d5-4f4b-bbf5-3232e7b23503_thumb_001_HD.jpg",محاکمه یک شهروند عراقی در سوئد به اتهام همکاری با شبکه تروریستی مرتبط با جمهوری اسلامی
+https://daq1pvcuhj77l.cloudfront.net/1/846268528730440fa27a6558196529a1/hls/6eb0d216-d1d5-4f4b-bbf5-3232e7b23503.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/0d584ede13dc4c7ba689e01c21a4b91a/b5f2ea43-3f82-481a-87ed-8978d4ac5093_thumb_001_HD.jpg",اخبار نیم‌روزی | دوشنبه ۲۳ آذر
-https://daq1pvcuhj77l.cloudfront.net/1/0d584ede13dc4c7ba689e01c21a4b91a/hls/b5f2ea43-3f82-481a-87ed-8978d4ac5093.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a50b8b9f404d40beb7e25c11ac66ff93/0fed5065-4560-41b9-b508-7b4f687e65ab_thumb_001_HD.jpg",سفر مسئول سیاست خارجی اتحادیه اروپا به اسرائیل
+https://daq1pvcuhj77l.cloudfront.net/1/a50b8b9f404d40beb7e25c11ac66ff93/hls/0fed5065-4560-41b9-b508-7b4f687e65ab.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/99854bd9767049928cce80699511124f/ddd0ab5b-f704-44b3-a733-02629e0f9bbb_thumb_001_HD.jpg",خشم مردم از کم‌اهمیت شمردن مرگ ۸۰ نفر بر اثر آنفلوانزا
-https://daq1pvcuhj77l.cloudfront.net/1/99854bd9767049928cce80699511124f/hls/ddd0ab5b-f704-44b3-a733-02629e0f9bbb.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/33bf9ee3f7204ac2bada8d39394f8409/ce89369b-b241-4c13-be9e-2709e56e79b7_thumb_001_HD.jpg",اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/33bf9ee3f7204ac2bada8d39394f8409/hls/ce89369b-b241-4c13-be9e-2709e56e79b7.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c725dfc810a249f083bf44d25285b4fe/1386b62d-dafd-4a51-b62f-7e0c0fd6e227_thumb_001_HD.jpg",مهتاب قلی‌زاده: صرفه‌جویی تنها هفت درصد کسری گاز را جبران می‌کند
-https://daq1pvcuhj77l.cloudfront.net/1/c725dfc810a249f083bf44d25285b4fe/hls/1386b62d-dafd-4a51-b62f-7e0c0fd6e227.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/f9709b1bd2da487dae3d8d9239a59ff5/d85eca00-6093-46e1-b61c-b0f46f754853_thumb_001_HD.jpg",روایت شهروندان از تعویق دستمزدها و برخورد امنیتی با کارگران
+https://daq1pvcuhj77l.cloudfront.net/1/f9709b1bd2da487dae3d8d9239a59ff5/hls/d85eca00-6093-46e1-b61c-b0f46f754853.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/73931296bc58487ab621a7b0f9f0723a/f4597a97-5202-4440-972a-2e9ce793f1fb_thumb_001_HD.jpg",سرخط خبرهای دوشنبه ۲۳ آذر
-https://daq1pvcuhj77l.cloudfront.net/1/73931296bc58487ab621a7b0f9f0723a/hls/f4597a97-5202-4440-972a-2e9ce793f1fb.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c7a7aab90e2844fd8106337aef475eaf/937f1c25-e448-4bd1-834e-4f739eaa9bda_thumb_001_HD.jpg",هشدار رهبران گروه ۲۰ درباره پیامدهای پیشرفت مهارنشده هوش مصنوعی
+https://daq1pvcuhj77l.cloudfront.net/1/c7a7aab90e2844fd8106337aef475eaf/hls/937f1c25-e448-4bd1-834e-4f739eaa9bda.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/9b7b878714d9491986272d5be8fa7d87/3dd31ebd-27da-4bbf-9d51-9580b07bc976_thumb_001_HD.jpg",پیام مخاطبان ایران‌اینترنشنال از قطع گاز و برق همزمان با شیوع آنفولانزا
-https://daq1pvcuhj77l.cloudfront.net/1/9b7b878714d9491986272d5be8fa7d87/hls/3dd31ebd-27da-4bbf-9d51-9580b07bc976.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/4a05e2f350c64d4ea4a3f4bccf77dbb3/cf3b5fec-1b56-48b4-8651-31e0f057b279_thumb_001_HD.jpg",مرتضی کاظمیان: جمهوری اسلامی راه‌حلی برای خروج از بحران ندارد
+https://daq1pvcuhj77l.cloudfront.net/1/4a05e2f350c64d4ea4a3f4bccf77dbb3/hls/cf3b5fec-1b56-48b4-8651-31e0f057b279.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/66144366e3f140da91739aac21bb7bf7/9c4400ca-7733-4965-bf5d-6f8f9cb8720d_thumb_001_HD.jpg",مرتضی کاظمیان: نمی‌توان با قطعیت گفت که حمله نظامی احتمالی آمریکا، مشابه جنگ چهل‌روزه باشد
-https://daq1pvcuhj77l.cloudfront.net/1/66144366e3f140da91739aac21bb7bf7/hls/9c4400ca-7733-4965-bf5d-6f8f9cb8720d.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6b5e85bcbacc43dd836dd9d5baf49a2d/b680c4c9-c547-48e5-b1fb-3b75359390dd_thumb_001_HD.jpg",سرخط خبرهای سه‌شنبه ۲۴ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/6b5e85bcbacc43dd836dd9d5baf49a2d/hls/b680c4c9-c547-48e5-b1fb-3b75359390dd.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/8073609e455a48ce87047d6548190f64/39e885cb-ac74-40a7-8384-a25d50b72b34_thumb_001_HD.jpg",دیدار آیزنکوت و ترامپ؛ ایران و گزینه‌های نظامی روی میز گفت‌وگو
-https://daq1pvcuhj77l.cloudfront.net/1/8073609e455a48ce87047d6548190f64/hls/39e885cb-ac74-40a7-8384-a25d50b72b34.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/750ceee305e248f1bb0dc8221bfb4c18/8967a50a-fc8c-4c54-b70b-e51fddcfada7_thumb_001_HD.jpg",نخستین حمله اسرائیل به مواضع حزب‌الله در لبنان پس از آغاز به کار دولت آیزنکوت
+https://daq1pvcuhj77l.cloudfront.net/1/750ceee305e248f1bb0dc8221bfb4c18/hls/8967a50a-fc8c-4c54-b70b-e51fddcfada7.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a40b70ab5b67451fb39bcac276a53b07/8757248b-17b9-48ac-945b-5546fb209842_thumb_001_HD.jpg",فرزانه از مشهد: دخترم هر روز با ترس به دانشگاه می‌رود و دیگر می‌خواهد از ایران برود
-https://daq1pvcuhj77l.cloudfront.net/1/a40b70ab5b67451fb39bcac276a53b07/hls/8757248b-17b9-48ac-945b-5546fb209842.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c351f01649d04257bf8071f67f00e311/12882b22-9ecd-421a-af65-7daf473926bc_thumb_001_HD.jpg",هند حمله به کشتی تجاری با پرچم امارات در نزدیکی تنگه هرمز را محکوم کرد
+https://daq1pvcuhj77l.cloudfront.net/1/c351f01649d04257bf8071f67f00e311/hls/12882b22-9ecd-421a-af65-7daf473926bc.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/2e1f7052f53b4c1aa0779f0d5c358bb1/dda2cea4-c557-4d75-9df9-3bd963a49441_thumb_001_HD.jpg",برگزاری نشست چهارجانبه ایران، پاکستان، چین و روسیه درباره افغانستان در تهران
-https://daq1pvcuhj77l.cloudfront.net/1/2e1f7052f53b4c1aa0779f0d5c358bb1/hls/dda2cea4-c557-4d75-9df9-3bd963a49441.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/093f9d8dd6ae4902a2d395d47300626c/04e59be5-6317-47ab-b335-2fbd75dce3aa_thumb_001_HD.jpg",تحولات نشست گروه ۲۰؛ از امنیت تنگه هرمز تا مذاکرات تسلیحاتی آمریکا و ترکیه
+https://daq1pvcuhj77l.cloudfront.net/1/093f9d8dd6ae4902a2d395d47300626c/hls/04e59be5-6317-47ab-b335-2fbd75dce3aa.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/b8ed6a7f02fc4fd19055e1c754c31eae/27015aa9-1fb6-4d68-a537-9fba14aebb94_thumb_001_HD.jpg",هوشنگ حسن‌یاری: جمهوری اسلامی با حمله به کشورهای خلیج فارس به‌دنبال فشار بر آمریکا است
-https://daq1pvcuhj77l.cloudfront.net/1/b8ed6a7f02fc4fd19055e1c754c31eae/hls/27015aa9-1fb6-4d68-a537-9fba14aebb94.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/cbea8a6b047b4249947b0da7c1251622/c93ce064-758b-45ab-ab06-ce485bf120d1_thumb_001_HD.jpg",روح‌الله رحیم‌پور: ناامنی در تنگه هرمز هزینه‌هایی فراتر از خاورمیانه دارد
+https://daq1pvcuhj77l.cloudfront.net/1/cbea8a6b047b4249947b0da7c1251622/hls/c93ce064-758b-45ab-ab06-ce485bf120d1.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/98a52ae474bd4d95ab4fb5cf08ca77ba/6706d777-2de9-4fd0-a452-170b5cc17521_thumb_001_HD.jpg",تجمع ایرانیان کلگری در اعتراض به احکام اعدام در ایران
-https://daq1pvcuhj77l.cloudfront.net/1/98a52ae474bd4d95ab4fb5cf08ca77ba/hls/6706d777-2de9-4fd0-a452-170b5cc17521.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/599afe8b44664d6095afd7ff9238b8b1/ed3a27d1-aba1-4924-ae04-048f619b1076_thumb_001_HD.jpg",فرزین ندیمی: پهپادهای جمهوری اسلامی در کوبا امنیت کشتیرانی منطقه را تهدید می‌کند
+https://daq1pvcuhj77l.cloudfront.net/1/599afe8b44664d6095afd7ff9238b8b1/hls/ed3a27d1-aba1-4924-ae04-048f619b1076.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/9c3cc1366c974e3ba104480c2ef586bf/1caf7f02-51e8-46f8-9ad2-0af7505681ee_thumb_001_HD.jpg",راهپیمایی ایرانیان ونکوور در گرامیداشت یاد جان‌باختگان اعتراضات دی‌ماه
-https://daq1pvcuhj77l.cloudfront.net/1/9c3cc1366c974e3ba104480c2ef586bf/hls/1caf7f02-51e8-46f8-9ad2-0af7505681ee.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/fa08682c30b54103995591f0e02bb4fd/61fed13f-268c-4001-89a8-3e309eae6aad_thumb_001_HD.jpg",اختلاف بر سر صلح اوکراین و تاکید بر امنیت تنگه هرمز در نشست گروه ۲۰
+https://daq1pvcuhj77l.cloudfront.net/1/fa08682c30b54103995591f0e02bb4fd/hls/61fed13f-268c-4001-89a8-3e309eae6aad.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/d7cb84f3da424a0c927d71dbf329e8ca/43a38af6-ba29-4dd1-a4b7-259f6fcc06f6_thumb_001_HD.jpg",اخبار بامدادی | دوشنبه ۲۳ آذر
-https://daq1pvcuhj77l.cloudfront.net/1/d7cb84f3da424a0c927d71dbf329e8ca/hls/43a38af6-ba29-4dd1-a4b7-259f6fcc06f6.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/52c798e1f9af4d5995501611a00242aa/e5550a9c-692a-4e20-b305-f579689dcc34_thumb_001_HD.jpg",اخبار بامدادی | سه‌شنبه ۲۴ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/52c798e1f9af4d5995501611a00242aa/hls/e5550a9c-692a-4e20-b305-f579689dcc34.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/636750ca151f44f7838bda8f76412a62/efa2e4ad-9231-44ed-b4ee-a8e60b5967e9_thumb_001_HD.jpg",تایید حکم اعدام سه معترض ۱۴۰۱ در دیوان عالی جمهوری اسلامی
-https://daq1pvcuhj77l.cloudfront.net/1/636750ca151f44f7838bda8f76412a62/hls/efa2e4ad-9231-44ed-b4ee-a8e60b5967e9.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c535fff4921d4e41a97ca99085777e33/2f4b6086-c58a-4dce-81fb-9aa31e44e6f4_thumb_001_HD.jpg",میعاد ملکی: محاصره دریایی آمریکا به نتیجه‌ای رسیده که سال‌ها تحریم نفتی به آن نرسیده بود
+https://daq1pvcuhj77l.cloudfront.net/1/c535fff4921d4e41a97ca99085777e33/hls/2f4b6086-c58a-4dce-81fb-9aa31e44e6f4.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6d638a5cb2c748f4bb6d5f030876ed62/2b1ed832-8b3e-48e9-81de-d5d08e31c1a9_thumb_001_HD.jpg",کامیار بهرنگ: دولت جدید اسرائیل مقابله با تهدید جمهوری اسلامی را مرحله‌ای دنبال می‌کند
-https://daq1pvcuhj77l.cloudfront.net/1/6d638a5cb2c748f4bb6d5f030876ed62/hls/2b1ed832-8b3e-48e9-81de-d5d08e31c1a9.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/efd17fa906ca4fc6bc9f212583031ac0/2f674547-4538-4480-ad09-ed5eb867498a_thumb_001_HD.jpg",همبستگی ایرانیان با یهودیان استرالیا در نخستین سالگرد کشتار بوندای
+https://daq1pvcuhj77l.cloudfront.net/1/efd17fa906ca4fc6bc9f212583031ac0/hls/2f674547-4538-4480-ad09-ed5eb867498a.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/f6c2246989d14645b5dea61b4b07cbaf/db493068-8d2d-4922-90df-2c385e22126b_thumb_001_HD.jpg",شهرام خلدی: عادی‌سازی روابط ترکیه و آمریکا به رفتار آنکارا نسبت به جمهوری اسلامی ربط دارد
-https://daq1pvcuhj77l.cloudfront.net/1/f6c2246989d14645b5dea61b4b07cbaf/hls/db493068-8d2d-4922-90df-2c385e22126b.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/35513f4af2e34c248d4d2f1a0b1bb555/2e47be90-02ef-47ca-afce-88ac9d0e9b5c_thumb_001_HD.jpg",امیر گیتی: جمهوری اسلامی اهرم فشار خود در تنگه هرمز را از دست داده است
+https://daq1pvcuhj77l.cloudfront.net/1/35513f4af2e34c248d4d2f1a0b1bb555/hls/2e47be90-02ef-47ca-afce-88ac9d0e9b5c.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/be6ff622c1a24dac80f97fe905ead6fd/e40ebc36-9edc-43a1-9207-168960fc06f6_thumb_001_HD.jpg",آغاز هماهنگی‌ها برای دیدار آیزنکوت با ترامپ؛ جمهوری اسلامی محور ارزیابی امنیتی اسرائیل
-https://daq1pvcuhj77l.cloudfront.net/1/be6ff622c1a24dac80f97fe905ead6fd/hls/e40ebc36-9edc-43a1-9207-168960fc06f6.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/042e9370827e476b9816b25e9f9d6691/4b75bcd9-8c12-42bc-98e4-e0d5fbb7337f_thumb_001_HD.jpg",آلبرت بوته‌ساز: گسترش روابط اسرائیل با کشورهای عربی زنگ خطری برای جمهوری اسلامی است
+https://daq1pvcuhj77l.cloudfront.net/1/042e9370827e476b9816b25e9f9d6691/hls/4b75bcd9-8c12-42bc-98e4-e0d5fbb7337f.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/65facf93fe4049d6a6d048ff830dc60a/6ecef927-857d-4662-bbe4-fb2fbb8b4d91_thumb_001_HD.jpg",ترامپ از احتمال آغاز عملیات تهاجمی تازه علیه جمهوری اسلامی خبر داد
-https://daq1pvcuhj77l.cloudfront.net/1/65facf93fe4049d6a6d048ff830dc60a/hls/6ecef927-857d-4662-bbe4-fb2fbb8b4d91.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/ed17c7e262304333a893e516c682bec0/7ee525f6-ac26-4f81-8fbb-b816a60f3fb5_thumb_001_HD.jpg",کامیار بهرنگ: مردم ایران در دی‌ماه نظر خود را بیان کردند و جمهوری اسلامی هزاران نفر را کشت
+https://daq1pvcuhj77l.cloudfront.net/1/ed17c7e262304333a893e516c682bec0/hls/7ee525f6-ac26-4f81-8fbb-b816a60f3fb5.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/085fa87b815d461b9d00c7d221ce6768/5a8e9724-9f11-4d63-bbbd-73b334bfe507_thumb_001_HD.jpg",جورج هارونیان: دولت آیزنکوت با تشکیل کشور مستقل فلسطینی موافقت نخواهد کرد
-https://daq1pvcuhj77l.cloudfront.net/1/085fa87b815d461b9d00c7d221ce6768/hls/5a8e9724-9f11-4d63-bbbd-73b334bfe507.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/5bc61edb3f3d4a4fa6e1052fe2dece72/2160703a-3689-4581-9b57-b281c7588a0b_thumb_001_HD.jpg",اعتراض ایرانیان لندن به حضور دبیر پیشین شورای عالی انقلاب فرهنگی در کنفرانس «اسلام‌هراسی»
+https://daq1pvcuhj77l.cloudfront.net/1/5bc61edb3f3d4a4fa6e1052fe2dece72/hls/2160703a-3689-4581-9b57-b281c7588a0b.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/ab07f2e1113749ed900cddb821e78519/a70f7cf4-0080-4e7e-ba2c-5a338579801d_thumb_001_HD.jpg",سرخط خبرهای دوشنبه ۲۳ آذر
-https://daq1pvcuhj77l.cloudfront.net/1/ab07f2e1113749ed900cddb821e78519/hls/a70f7cf4-0080-4e7e-ba2c-5a338579801d.m3u8
-
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/b07bb104195449879800c78ad81dfca4/c08abe45-c493-47c6-abfa-0d51293884c6_thumb_001_HD.jpg",اخبار شبانگاهی | دوشنبه ۲۳ آذر
-https://daq1pvcuhj77l.cloudfront.net/1/b07bb104195449879800c78ad81dfca4/hls/c08abe45-c493-47c6-abfa-0d51293884c6.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/318b75f021de47899e3109fa0ade6134/fe95d0a1-343b-4955-9c30-ebcbd5905864_thumb_001_HD.jpg",سرخط خبرهای سه‌شنبه ۲۴ آذر
+https://daq1pvcuhj77l.cloudfront.net/1/318b75f021de47899e3109fa0ade6134/hls/fe95d0a1-343b-4955-9c30-ebcbd5905864.m3u8
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/m3zdsgee17ng6h9t/pjgaqsfqit9oz21j.jpg",Can't Trust Anyone's Cooking? The Psychology Behind That Food Mental Block
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50251636177_50251636387/50251636387/hf-uuid-1655ddee-8e81-43eb-a4e2-9afbb6f4a877/50251636387_lowres.mp4
@@ -3281,24 +3278,6 @@ https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/pla
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
-
-#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir@HD",RasoulallahTv (1080p)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
-
-#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir@HD",WiseHumanTv (1080p)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/aeS4Sjv.png" tvg-id="ICnet1.ca@SD",icnet 1
 #EXTVLCOPT:network-caching=2000
