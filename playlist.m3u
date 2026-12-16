@@ -1044,15 +1044,6 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -1451,6 +1442,66 @@ https://daq1pvcuhj77l.cloudfront.net/1/5bc61edb3f3d4a4fa6e1052fe2dece72/hls/2160
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/318b75f021de47899e3109fa0ade6134/fe95d0a1-343b-4955-9c30-ebcbd5905864_thumb_001_HD.jpg",سرخط خبرهای سه‌شنبه ۲۴ آذر
 https://daq1pvcuhj77l.cloudfront.net/1/318b75f021de47899e3109fa0ade6134/hls/fe95d0a1-343b-4955-9c30-ebcbd5905864.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/uhvicsqy75qo8rcx/l672oovhm3nxqtoy.jpg",White House vs. Critics: Should TikTok's $300M Privacy Settlement Fund D.C. Construction?
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50272529657_50272529840/50272529840/hf-uuid-00b1157d-9f24-4dc0-858c-9e9dd11d0d17/50272529840_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/4itgq3sdui93d1zp/domgffrouk2cmqf7.jpg",Officially Too Damn Old for the Club at 37?! New Survey Reveals When People Choose the Couch
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50272512565_50272512740/50272512740/hf-uuid-bc1bf080-e077-44a1-9a6f-e7af7dd3d801/50272512740_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1ir5tg8tzpoe2cvf/w7g5l45a5cz8q8gb.jpg",35 Years Behind Bars: Jury Rejects Defense in Montgomery County Assault Trial + Survivor Help
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50272456752_50272456982/50272456982/hf-uuid-adcd84e6-b76e-4b8d-baf9-728399f1cbc9/50272456982_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/0jzlw4c462g53ugf/2c2cptmpx6fqdahx.jpg",Houston Stars Give Back! Propain, DJ XO &amp; D-WReck Talk Hoop Dreams Celebrity Christmas Game
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50272485585_50272485773/50272485773/hf-uuid-4b0116d5-c968-446f-97e9-aecd7449ade0/50272485773_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/mkmb6y6hwlub9hea/0hgkieyfgwxh4y2r.jpg",Felony Stalking Case Dismissed: Bethany Osborne Reveals What Happened &amp; What It Cost Her
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50272421616_50272426563/50272426563/hf-uuid-1b37731c-bad1-46d5-96a4-d67dad2bad38/50272426563_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/v6cid9z05wpzbre2/z4q0osixs01squew.jpg",Felony Stalking Case Dismissed: Bethany Osborne Reveals What Happened &amp; What It Cost Her
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50272421616_50272421920/50272421920/hf-uuid-d3435469-8b1a-4228-8780-a7de278e788b/50272421920_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ae0hmco1y2qefb61/b8l57f2fjngvnm68.jpg","Black Fatigue" &amp; Viral Clashes After Jacky Liang's Death: Real Tension or Social Media Hype?
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50272406482_50272406734/50272406734/hf-uuid-815a2dab-c39a-4d6c-9b76-febe79cb5b97/50272406734_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/b3s9fihyi4qy1sld/prj2htojgvhbm87i.jpg",Mother speaks out after daughter killed in domestic violence incident
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50272025409_50272025753/50272025753/hf-uuid-e389a90f-77ff-4638-a5fb-7c0b4a9de102/50272025753_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/hood17spd35owthh/w2drcua9w222c1q3.jpg",Houston weather: Warmer day expected on Wednesday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50270987814_50270987961/50270987961/hf-uuid-d702c477-b04b-4bab-97d7-86961f520aa5/50270987961_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/932u1mgj21qk19kj/uvk89l57oi1mjzfo.jpg",S.A.V.E Rescue organization seeking fosters, volunteers, adopters
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50270947930_50270948271/50270948271/hf-uuid-bfee0ab1-f475-4952-8b4d-87c68e9502c7/50270948271_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/3d5mi8xp1eys0v2i/i6a39enzoish5pna.jpg",Alief ISD enrollment drop hits campuses
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50270836590_50270836797/50270836797/hf-uuid-57ccc913-2605-4c93-95e7-9d8c98c7e473/50270836797_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/zkzehmd2avfdzpvr/2v4yemmp5dq6moob.jpg",Houston weather: Warmer temperatures for Wednesday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50268140343_50268140535/50268140535/hf-uuid-8560f758-0bed-4efb-9f21-ff1ed5e35a86/50268140535_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/yvsuk2zq6431k8z2/7wamqq6puclbntv5.jpg",Pearland mother, daughter killed in Louisiana crash
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50268086055_50268086223/50268086223/hf-uuid-446c2c6a-44cb-47ae-84e2-1d014d6015b3/50268086223_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/z946ikjd220ppo4h/52bxfwpz20cvl0t4.jpg",Postal worker returns to work after viral video
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50267928351_50267928551/50267928551/hf-uuid-34043e14-e810-4124-8b5d-ac65eb10daf5/50267928551_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/28jreea1pxv096vc/xcrt15cd8gzxsqe7.jpg",Farewell to "The Six Million Dollar Man": Reflecting on Lee Majors’ Life &amp; Legacy
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50267765834_50267766074/50267766074/hf-uuid-40e94fb1-c074-4df6-be37-e8ce0eddd2b3/50267766074_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/76f7280yu0ec7lyh/36u5nyhcx41v07g9.jpg",12 Days of Christmas 2026: Day 5 with the Lazo family
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50264172800_50264173138/50264173138/hf-uuid-ff54f668-a509-4091-b5d4-955798667827/50264173138_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/qfrbix86izp6lng0/8b6p855hgy46scah.jpg",Your Legal Questions: December 15, 2026
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50264099819_50264099950/50264099950/hf-uuid-749db52a-5ffc-4ec7-b97f-ebe6f41661d1/50264099950_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/pz6fhmhxioyofdm9/5u3h1hsv12q8awus.jpg",Real Reindeer Rentals: Bring North Pole Magic Home
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50259633737_50259633953/50259633953/hf-uuid-2dbc9c70-b2a5-4f23-9073-af272392e4a4/50259633953_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/dhv0fr6uw3l2zxp0/brmobo8e0dopyzst.jpg",3-year-old girl celebrates end of cancer fight in Houston
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50258665307_50258665488/50258665488/hf-uuid-35059352-7d24-4c37-adc0-efe47ab0ae5a/50258665488_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ykonvif3n62pyq6d/ijslqkovjvd4qwzp.jpg",Houston weather: Sunny, chilly Tuesday with light winds
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50257479113_50257479235/50257479235/hf-uuid-1689697b-66c9-402a-bd75-6da7434de2ce/50257479235_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/m3zdsgee17ng6h9t/pjgaqsfqit9oz21j.jpg",Can't Trust Anyone's Cooking? The Psychology Behind That Food Mental Block
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50251636177_50251636387/50251636387/hf-uuid-1655ddee-8e81-43eb-a4e2-9afbb6f4a877/50251636387_lowres.mp4
@@ -2291,66 +2342,6 @@ https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ptpw8gy3vdq6x7y7/jwdj9a8q0ezagj8s.jpg",Finding Real Gratitude in Tough Times: Faith Leaders Share What Truly Matters This Thanksgiving
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49866130128_49866130331/49866130331/hf-uuid-a6d160b2-ca3c-4d7a-93e3-237fb889b234/49866130331_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ivl1yvyxmsfq8uhd/172jz37nb6ki4ok5.jpg",What you need to know regarding electric bikes before purchasing
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49865773369_49865773555/49865773555/hf-uuid-8e8e4a87-566d-473e-b7c3-ecd02ee7852f/49865773555_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9n13umj6sw2ajjc3/rf3thashx1s12axm.jpg",Houston weather: Cool day ahead for Thanksgiving
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49865564676_49865564788/49865564788/hf-uuid-f8443aca-fe03-43f7-b1ee-b0787ae892a8/49865564788_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/xcwbkemi1qdmeef2/5fzzmhizi0n9me4j.jpg",Could Essence Festival move to Houston?
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49865530164_49865530357/49865530357/hf-uuid-3ae6e00e-9146-458c-a0f4-a0fb8f9e2d46/49865530357_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/y8ahpuq2k2ba0cku/5bomlur2dm70eett.jpg",Jim "Mattress Mack" McIngvale donates $40K to Pearland High School band
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49864458604_49864522766/49864522766/hf-uuid-27f5fe3b-020a-42a9-8aac-df2e709d0f17/49864522766_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9ob104nek7y4tqxg/5r17pdsf257rahrl.jpg",Jim "Mattress Mack" McIngvale donates $40K to Pearland High School band
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49864458604_49864458829/49864458829/hf-uuid-b5c4556f-92eb-4943-8b94-c869b03f100b/49864458829_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1v3oaurmucif0jbu/s9533i0nsh6w6iqk.jpg",Help Pearland ISD band with additional expenses following parade delay
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49863584921_49863585118/49863585118/hf-uuid-05249941-7b17-4665-bada-2482bbb9cbec/49863585118_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/asnt49yc6ev1th0o/lnio9bdlebst9hym.jpg",Houston weather: Cool for Thanksgiving
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49862603432_49862603554/49862603554/hf-uuid-02debc46-92af-415d-ae2c-d1ed6266eeed/49862603554_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/w402696y67td8kyt/qbtjoqqh3rge41jh.jpg",Holiday cooking: Safety do's and don't's
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49862454641_49862454873/49862454873/hf-uuid-f3ef22e9-057a-4966-9e64-2f96b7de3513/49862454873_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/e0zowt8lhwfmu17m/1vtgy916j0iivn0u.jpg",Questions raised following deadly Houston highway crash
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49862048842_49862049048/49862049048/hf-uuid-f2b34bd6-9f39-4fb8-8f50-5be30a791c8c/49862049048_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/nrrqahjgzi2qm8hs/l6bjc58g6d0k0zwq.jpg",Online platform answering wine questions
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49861329403_49861329525/49861329525/hf-uuid-e71ff95f-264a-4eff-b74a-82526d13a947/49861329525_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/5hnct4f29xuj0oby/m9inz534ey6aek4b.jpg",Kilmar Abrego Garcia self-deports to Spain
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49861199698_49861199840/49861199840/hf-uuid-c0c52a93-6d6d-4fd3-9667-a0dafc9ea665/49861199840_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/lhwn47o1f992z7qt/v3dm341gag94ggat.jpg",Thanksgiving Graham Cracker Brittle Recipe
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49855794326_49855794431/49855794431/hf-uuid-23f1ba7d-1133-4f3e-b225-69ba8e960d72/49855794431_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/zwaorvhdt6w7wy89/q9b5bxh66c3club5.jpg",Thanksgiving Apple Cheesecake Dip Recipe | Family Feast
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49853830594_49853830694/49853830694/hf-uuid-5909ac2d-81e5-41b6-9297-5418850eba46/49853830694_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1ew1k2rgw8zeo0g4/4yt5tzk53fqz8hnw.jpg",Houston weather: Cool Wednesday despite sunny skies 
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49852914262_49852914406/49852914406/hf-uuid-257897ef-4a52-458a-be2e-7c7ae52982d6/49852914406_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/wcylfo4qvfsmjwkm/xcl620fuw2hg98zz.jpg",How to Shop Black Friday Without Going Into Debt (Expert Advice)
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49846846603_49846846786/49846846786/hf-uuid-b15f8385-7f7f-497e-9bea-dcb2a5e7521c/49846846786_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ikkzif1qyd9wljm9/ciwakc2kd240u7mr.jpg",No Cooking Required: Houston's Best Thanksgiving Day Eats (Soul Food, Vegan Pizza &amp; More)
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49846560135_49846560339/49846560339/hf-uuid-7bfbf364-4d7e-4901-a778-87b1004bd348/49846560339_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/glga7qnntup07n06/izzr0pl2exj87484.jpg",Don't Experiment on Thanksgiving: Chef Nureka Calls Out Viral Holiday Food Trends
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49846625167_49846625360/49846625360/hf-uuid-b7a7baa5-087b-4d99-9a60-2d34ee414ffa/49846625360_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/i9ixjooh0mt75j20/61u949yndnxefpy1.jpg",Houston weather: Cooler temperatures on the way for Wednesday
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49845436059_49845436170/49845436170/hf-uuid-48c8e982-7992-4d95-a55d-e1c3a8a51f2e/49845436170_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/nrhvsa8pf9vmtogk/5hm0uae4tjpgigys.jpg",Deadly 18-wheeler crash, explosion shuts down highway for hours
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49845226957_49845227294/49845227294/hf-uuid-4b8c6747-05e1-471f-a2dc-536f9564c0ff/49845227294_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/0mp2w6hp1m617njm/meuhp10ro8flak08.jpg",Houston-area company brings A.I. holograms to airports, hospitals
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49843116082_49843116320/49843116320/hf-uuid-0f3b644c-4be4-42a1-8077-b996dfd7a875/49843116320_lowres.mp4
 
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
