@@ -1044,6 +1044,15 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 
+#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
+
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -1433,6 +1442,39 @@ https://daq1pvcuhj77l.cloudfront.net/1/1b22eb019f624b1e80b072537a522063/hls/a534
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6f90b4f95d604b48a1cdf2d212938b7e/5cc65212-a589-46f2-9954-b4b7f2ea52ee_thumb_001_HD.jpg",فریدون: در اسرائیل چه کسی حرف آخر را می‌زند؟
 https://daq1pvcuhj77l.cloudfront.net/1/6f90b4f95d604b48a1cdf2d212938b7e/hls/5cc65212-a589-46f2-9954-b4b7f2ea52ee.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/gcwbnqxl3z6296om/hdw7axf3u97of6xb.jpg",Festive fails &amp; Holiday drink challenge 
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50332102284_50332910901/50332910901/hf-uuid-e977ddd4-2d5b-4f25-875d-14f75171f28a/50332910901_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/bzd4qde01efcc9fw/v2yy6u8sdaua0e3p.jpg",Houston weather: Quiet start to the weekend, rain returning
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50333716270_50333716383/50333716383/hf-uuid-18e1d9f5-0c91-4df6-879f-bf90e005da67/50333716383_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/hzcdg2r2qre0t7t3/eygqyr6kgfdgayo8.jpg",Ex-wife charged in dead pastor forgery
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50333675796_50333676005/50333676005/hf-uuid-edc9b6ad-60cf-47c1-aa8e-adf4a5ed7388/50333676005_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ba5dvmfnli7k70mb/b8uvyz8dahumuwd1.jpg",Animal cruelty suspect released on bond
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50333555722_50333556064/50333556064/hf-uuid-8aad4471-a034-4dcd-bfeb-63a4abf3825b/50333556064_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/z8ncecb31ugdkoo9/i37pej4j7etfrp76.jpg",Talkin’ Houston Sportz
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50332876672_50332876779/50332876779/hf-uuid-3b31a4d4-ad00-4277-89a9-22509466b9fd/50332876779_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/pfyq7n43uugh1xdw/cmv5dyunezimas6u.jpg",Houston weather: Quiet start to the weekend, rain returning on Sunday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50330570907_50330571044/50330571044/hf-uuid-33ba74ad-e10b-4b1a-aaf4-f7882b3e6bff/50330571044_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/0om88jgztzfr2mhq/95gt9l9a911jekq5.jpg",Houston airport food, drinks could get more expensive
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50330436603_50330436833/50330436833/hf-uuid-f435ae94-a082-4efa-92bd-451554ceda8b/50330436833_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/7c9rvpslprno64el/3phs9usztfmjnc8t.jpg",Disturbing video: Houston man accused of hanging, beating dog
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50325483498_50325639820/50325639820/hf-uuid-64d68126-2705-4d22-8725-61c2e2034f74/50325639820_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/rotu62t9b1tt1wz4/df6hhtmj09mpfnmp.jpg",12 Days of Christmas 2026: Day 8 with the Loya family
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50324308102_50324308419/50324308419/hf-uuid-ac574100-69e4-4ba4-9e4a-f422e83e439c/50324308419_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/rd2zqh2zkozmll2w/bg72byr3tbz4cbyn.jpg",Houston weather forecast with Blippi and Toro!
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50324128646_50324128864/50324128864/hf-uuid-41f57ec5-a1ac-40d1-b710-3cbf17dadc24/50324128864_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/g4azg832oix2m496/fv0vuxu57c4qbx81.jpg",Houston weather: Cool and clear, but storms return Sunday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50320861609_50320861747/50320861747/hf-uuid-a530514c-b6cf-477f-a4c4-0a62f88c708b/50320861747_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/5ag8gzz1f8d4g4ym/2gl5iem5jhpnnnmn.jpg",From Neighbors to Newlyweds: Monique and Ron Adams’ Love Story
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50309548289_50309685074/50309685074/hf-uuid-815b33d0-4145-4102-b1bc-da59d5f8682e/50309685074_lowres.mp4
@@ -2300,39 +2342,6 @@ https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/gjfkcczjrkuw5gnl/2xxjb8i3lwvbncyc.jpg",Houston weather: Warm day ahead on Tuesday
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49964259672_49964259799/49964259799/hf-uuid-07858a0f-5df0-40a0-9373-66915bdb6022/49964259799_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/enrxy6cfc1c5aqaa/dea6g10yedtu44q4.jpg",The Woodlands Mall shoppers scared following burglary in parking garage
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49962473886_49963664763/49963664763/hf-uuid-658b407d-a850-42f4-8b08-0dcb94e7b0a4/49963664763_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/17t5sz763r369s9p/5kat9xk8mrque1ix.jpg",Explaining Houston-area Sheriffs' ICE agreements ahead of Dec. 1 deadline
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49961014130_49961014339/49961014339/hf-uuid-728e10b9-648d-4ccb-956c-611198b46de9/49961014339_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/b1i13c2idbaa0jbj/bgh9e0olc0f5mibj.jpg",Houston weather: Warm temperatures return for the next few days
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49960866377_49960866524/49960866524/hf-uuid-3ab4cbd6-24e4-41f1-aa9e-1abf46f48da5/49960866524_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/6t0ej6s4bxgl51fu/heuaim1q681nizs2.jpg",Seven people arrested on charge of solicitation of a minor
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49960625583_49960625775/49960625775/hf-uuid-3b228ae1-5ce9-4f9d-8880-032a64fed063/49960625775_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/6lfs0rhpysfhs94i/alojogj76nl5c3qp.jpg",2 killed following house fire in Galveston
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49960563824_49960564045/49960564045/hf-uuid-b9c15cff-ab3b-4029-a046-6bcdef4ff12c/49960564045_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/xxh2ikvmez9e708l/dhqdf8j7upq0fu00.jpg",Dead Sea Scrolls exhibit at Houston Museum of Natural Science
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49955228671_49955228875/49955228875/hf-uuid-3cc3b860-2136-4a87-9650-5a5f8bf79cc3/49955228875_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/x43n1uxyr4sqhoxg/t1ms2zdxs32k5u82.jpg",2 dead, 3 injured in Galveston house fire
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49955139250_49955139501/49955139501/hf-uuid-56385ded-7902-4f56-a4af-3a6a366ca44a/49955139501_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9l5vhfkpdhwltqi7/aaquct48gq6v2jre.jpg",Houston weather: Sunny, chilly Monday; storms arrive Thursday
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49951924934_49951925076/49951925076/hf-uuid-c52401c1-92dc-4cd8-9249-ca8f22953378/49951925076_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/pi8diufy9gxtikle/20kouzzuspru6fxq.jpg",Galveston West End house fire kills 1, severely burns 3
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49951656862_49951658904/49951658904/hf-uuid-16a921c9-e187-4ee8-9218-2d982da8e78d/49951658904_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/or8ramz4y7r07sdd/avtmw0x0pd8lnxgx.jpg",Houston weather: Nov. 29 overnight forecast
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49944512872_49944512985/49944512985/hf-uuid-b583781e-db70-4f61-b2f3-a70c07d1a641/49944512985_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/p8yojlzu6w75qulw/5f2kjyxu30b1qufq.jpg",Thousands fly through Houston after Thanksgiving
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49944171440_49944171599/49944171599/hf-uuid-85327114-067f-479b-9c5f-7cdc6101f2a1/49944171599_lowres.mp4
 
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
