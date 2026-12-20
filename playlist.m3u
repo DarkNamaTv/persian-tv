@@ -3357,7 +3357,7 @@ https://icnet2hls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://ic3hls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/RsKKULI.png" tvg-id="KalemehTV.uk@HD",Kalemeh TV
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/RsKKULI.png" tvg-id="KalemehTV.uk@SD",Kalemeh TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -3366,7 +3366,7 @@ https://ic3hls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://klmhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/tucTC1O.jpg" tvg-id="MohabatTV.us@HD",Mohabat TV
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/tucTC1O.jpg" tvg-id="MohabatTV.us@SD",Mohabat TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -3447,7 +3447,7 @@ https://arkhls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://clshls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 group-title="ایران" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/persian-tv@master/logos/dejtv.jpg" tvg-id="DejTV.ir@HD",Dej TV
+#EXTINF:-1 group-title="ایران" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/persian-tv@master/logos/dejtv.jpg" tvg-id="DejTV.ir@SD",Dej TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -3465,7 +3465,7 @@ https://rdejhls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://kurdchhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 group-title="ایران" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/persian-tv@master/logos/setarehtv.png" tvg-id="SetarehTV.uk@HD",Setareh TV
+#EXTINF:-1 group-title="ایران" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/persian-tv@master/logos/setarehtv.png" tvg-id="SetarehTV.uk@SD",Setareh TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -3474,7 +3474,7 @@ https://kurdchhls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://setarehhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 group-title="ایران" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/persian-tv@master/logos/zedtvpersian.jpg" tvg-id="ZedTV.ir@HD",Zed TV
+#EXTINF:-1 group-title="ایران" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/persian-tv@master/logos/zedtvpersian.jpg" tvg-id="ZedTV.ir@SD",Zed TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
