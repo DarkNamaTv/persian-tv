@@ -1044,15 +1044,6 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -1430,6 +1421,30 @@ https://daq1pvcuhj77l.cloudfront.net/1/7ee8ab44a99d43ec8d4fa81bbc3e52ac/hls/7d81
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/e4b533d830fa482e9be3a62e3f5a235b/009e586c-d3d0-4633-bf4f-6f13a4d364c3_thumb_001_HD.jpg",سرخط خبرهای شنبه ۲۸ آذر
 https://daq1pvcuhj77l.cloudfront.net/1/e4b533d830fa482e9be3a62e3f5a235b/hls/009e586c-d3d0-4633-bf4f-6f13a4d364c3.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/aggppskw2yt06946/zm35pm0y8l4iazya.jpg",Houston weather: Dec. 19 overnight forecast 
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50353270998_50353271172/50353271172/hf-uuid-8f0e7517-c8e0-4485-ab16-4f80ab82b269/50353271172_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/0qe1biequ1gz6q8w/b3gyfp26hgwo4x08.jpg",Mother of 3 shot, killed in North Harris County 
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50352993443_50352993801/50352993801/hf-uuid-fe8ee1e2-9d7c-4124-8b4a-deb39a0ba05c/50352993801_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/jwx3guup2bp6cqor/pqbze09clif38705.jpg",Texas Workforce Commission takes unemployment portals offline following cyber incident
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50350422996_50350423398/50350423398/hf-uuid-c918978f-9bdd-4e80-a298-40c3a0302464/50350423398_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/xgteb41iddl0gigk/2zgazrsmhjmw36om.jpg",Houston woman finds metal in Chick-fil-A meal
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50350211658_50350214691/50350214691/hf-uuid-91b8bf41-c59a-4473-b52e-937f9a84adcf/50350214691_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/44u6uw7wyxke4dtn/h85glzureu9muswe.jpg",The Drop - Nine Inch Nails, Alan Jackson, and more
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50312536395_50313412051/50313412051/hf-uuid-e9df2ec8-6764-4abf-9693-51d873ab1078/50313412051_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/hf3ijzbxtp7w60g4/f1y19k4bjhrm3ivh.jpg",Houston weather: Dec 19 evening forecast
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50349675160_50349675492/50349675492/hf-uuid-baf21e80-310e-4134-aeac-45512d77235c/50349675492_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/r55vmwpm9w5qrq1j/cqe3kvyen7r72j7y.jpg",Foodies &amp; Friends - Tour de France
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50332211344_50332211681/50332211681/hf-uuid-62b17900-6f31-4ffc-b85f-6fc013c661e5/50332211681_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/4b5m8r24q065bee8/6pw9exqi4xn6i32j.jpg",Houston weather: Dec. 19 morning forecast
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50341369886_50341370145/50341370145/hf-uuid-b06c35d2-ccd5-4037-ad7c-b4b927538fe9/50341370145_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/gcwbnqxl3z6296om/hdw7axf3u97of6xb.jpg",Festive fails &amp; Holiday drink challenge 
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50332102284_50332910901/50332910901/hf-uuid-e977ddd4-2d5b-4f25-875d-14f75171f28a/50332910901_lowres.mp4
@@ -2306,30 +2321,6 @@ https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_4998230
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9qijuqk8d9h5vnrp/7rcvn1pucmliik10.jpg",Content creator reporting on potholes in Houston goes viral
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49982255187_49982255393/49982255393/hf-uuid-0a5f639c-35a2-4f83-bf7c-780db19a3138/49982255393_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/jddazi6zhbzirqeu/kxha7ycp8lkunjot.jpg",FULL UPDATE: Harris County deputy dies in motorcycle crash
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49977035530_49977035982/49977035982/hf-uuid-881be92a-8d59-40a5-b59a-4298a5f24035/49977035982_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/rqb0j2ewnjzwjgmn/1o7oc1aa96kbjfm8.jpg",Harris County motorcycle deputy injured in Porter crash
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49975726840_49975727060/49975727060/hf-uuid-805aeade-08a6-4ba8-9fcb-0987d3d6efcc/49975727060_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/en6hjhrlkg451nek/12rtxk1zjnlcs73x.jpg",What Houston can expect this winter: 2026-2027 Southeast Texas outlook
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49974844268_49974889692/49974889692/hf-uuid-d50a50a5-51bf-4e3e-adf4-73a812617b03/49974889692_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/yn80017c9g9jse1o/aukf5os5lwc0v3oq.jpg",Langham Creek High School student Making the Grade
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49974511183_49974511320/49974511320/hf-uuid-c0f2cae4-0ee1-439d-8bc6-598a480def1e/49974511320_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/y9psh0wassrzv8b7/v06ea0ujnlpvn144.jpg",DEMOCRAT FIGHT | D.C. Daily
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49972791671_49972835124/49972835124/hf-uuid-c0d6afa7-5c63-49b0-9eea-b580c3d0a4bb/49972835124_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ic5cz601gi5ff49d/yy2ebkm6q32i1fry.jpg",Houston weather: Warmer Tuesday; storms Thursday
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49972751676_49972751794/49972751794/hf-uuid-a76c3225-6424-460d-be97-56df39f174b5/49972751794_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/qdrvbnmq39hm9l8l/ljg8skgibnj4y4ok.jpg",What the Headlines?! Wedding Antics, Throuples &amp; Bedroom Biohacking
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49965603487_49965603577/49965603577/hf-uuid-6a75c0dc-3644-43d0-a6d1-b93401bf14dc/49965603577_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/gjfkcczjrkuw5gnl/2xxjb8i3lwvbncyc.jpg",Houston weather: Warm day ahead on Tuesday
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49964259672_49964259799/49964259799/hf-uuid-07858a0f-5df0-40a0-9373-66915bdb6022/49964259799_lowres.mp4
 
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
