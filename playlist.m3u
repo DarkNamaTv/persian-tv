@@ -1044,15 +1044,6 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -1466,6 +1457,42 @@ https://daq1pvcuhj77l.cloudfront.net/1/f675505e475d40f8832fa62db3a565d6/hls/6edd
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/37e86c5472364191a395ceafcc45a9fe/51e11715-245d-44ea-85d8-a42ec8f28713_thumb_001_HD.jpg",سرخط خبرهای یکشنبه ۲۹ آذر
 https://daq1pvcuhj77l.cloudfront.net/1/37e86c5472364191a395ceafcc45a9fe/hls/51e11715-245d-44ea-85d8-a42ec8f28713.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/wpnhhovcqn6z7hv9/drlim5bgnbtf4opo.jpg",Houston weather: Dec. 20 overnight forecast
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50374218663_50374218782/50374218782/hf-uuid-3df024f2-1570-4d0a-a4eb-2b9bb6d1635f/50374218782_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/xamnhtt24bm5h5no/ue6dde3gbnohh5uk.jpg",Teen takeover at Houston's Discovery Green Park
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50373912590_50373912804/50373912804/hf-uuid-05875b5c-f988-4dfd-bfc3-664714c4b410/50373912804_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/7g89xi25vqvawq34/cypp4txx0ye5q1be.jpg",Missing Houston woman found dead; child's father now wanted
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50370342417_50370342668/50370342668/hf-uuid-7bbe9dd7-3200-4422-a493-7982bbb13e34/50370342668_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/w3jjb4caq2xg3d1s/3wk9zzrnk9ra4h5j.jpg",Will Hinojosa end 'Operation Lone Star' ? | What's Your Point?
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50370080173_50370080294/50370080294/hf-uuid-f6c334a9-1ac1-44c9-85b9-369e3d7f239e/50370080294_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/d4gb3782l12e7jj5/d3sngbbt5kf3x6rd.jpg",Houston weather: Dec 20 evening forecast
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50369922793_50369922958/50369922958/hf-uuid-57804af8-16c5-440f-b5f1-9dfe01d0963b/50369922958_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/2w6sfyhuydf2gbqq/nb3wuabgm2dpcseq.jpg",Montgomery County sergeant still hospitalized from hostage scene
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50369782474_50369782986/50369782986/hf-uuid-f48a66b4-9062-48f4-9507-7e4feeca2eec/50369782986_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1jieeih0lua1rz3n/5zh0ktlg7sa80mle.jpg",Texas Republicans rethinking 'RINO' label | What's Your Point?
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50369585473_50369585611/50369585611/hf-uuid-b7f717a0-91e1-47bf-9cd6-be0d391c073a/50369585611_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/plyxkjewjccuowzr/ofoftssletzxi3av.jpg",DOJ sues Houston over ICE policy | What's Your Point?
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50369464011_50369464143/50369464143/hf-uuid-8ced4ec8-0bbc-434a-bc93-cea234559045/50369464143_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/y2cbpnjpz87jxjqs/oudkvwh4q30mmq9i.jpg",What's Your Point? Overtime | Dec. 20, 2026
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50365240650_50365240735/50365240735/hf-uuid-8185dc55-ffaa-40be-b1ca-1e780e47aaa2/50365240735_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/k7f30hjzm53b6vjg/xnnmyik9nmj9vpdr.jpg",DOJ sues Houston, Esptein bill approved, Hidalgo's last Commissioners Court, and more  | What's Your
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50365191976_50365192074/50365192074/hf-uuid-60ccec85-0756-41dd-b06d-b740643a6569/50365192074_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/fpsqy4nwhfjrnrct/dg5u8ddi5nln2erm.jpg",Houston Injury Report: December 20, 2026
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50364270231_50364270443/50364270443/hf-uuid-96c0c5a0-1e65-4432-a144-91be057a310e/50364270443_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1oc7s7smulkww93z/9z080a6kguxim33y.jpg",Houston weather: Dec 20 morning forecast
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50363616913_50363617050/50363617050/hf-uuid-8a177807-6f08-47e7-a374-09b6c2b8d314/50363617050_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/aggppskw2yt06946/zm35pm0y8l4iazya.jpg",Houston weather: Dec. 19 overnight forecast 
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50353270998_50353271172/50353271172/hf-uuid-8f0e7517-c8e0-4485-ab16-4f80ab82b269/50353271172_lowres.mp4
@@ -2331,42 +2358,6 @@ https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_4
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/qrjmlw04y60m5szn/8prb1in9voy2n16u.jpg",Los Angeles Under Emergency: Resident Gives On-the-Ground Update as rare Level 4 Flood Threat Hits
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49985901825_49985902100/49985902100/hf-uuid-1516f5e6-898c-4772-ac89-9d5d1429ecf6/49985902100_lowres.mp4
 
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/2uuj2fskybpf5uy5/nxjkbt31oqsko4qd.jpg",Predatory &amp; Toxic: How an Illegal Dumping Scheme Targeted Older Immigrant Landlords in Houston
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49985864108_49985864334/49985864334/hf-uuid-b96e7b8c-fe5e-41d9-b35d-039591852a53/49985864334_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/3yti95w7bxbzrkif/oopzmw414gspdl4c.jpg",Porch Pirates, Fake Texts &amp; Parking Lot Thieves: How to Protect Yourself This December
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49985814764_49985831937/49985831937/hf-uuid-4f23fd45-79d2-44f1-821e-b6e91172fc29/49985831937_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/vuyu3fpv0ee0byyx/pydejmmjwhqkw4dr.jpg",Predatory &amp; Toxic: How an Illegal Dumping Scheme Targeted Older Immigrant Landlords in Houston
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49985814764_49985814966/49985814966/hf-uuid-005ff120-9b13-4a5a-9d88-a9eab163f368/49985814966_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9rdby3t0a349n6k0/5d574j2x7yl4340a.jpg",Preying on Immigrant Landlords: Precinct 1 Busts Man Accused of Dumping Hazardous Waste
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_49985794907_49985795125/49985795125/hf-uuid-e455ea8a-ab8e-4212-81f2-74d917dc3b93/49985795125_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ogi1ewl8s2vyfjr8/ht2tfkvmhntbsjuz.jpg",Holiday at the Marquis
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49985397717_49985397952/49985397952/hf-uuid-2b4bccd3-4492-4aa2-9ff5-6f6b516122b0/49985397952_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/erkyflw0zvdvxd0y/5xx020i6g5fl7fax.jpg",Search continues for inmate who escaped custody at Conroe hospital
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49985287871_49985288087/49985288087/hf-uuid-c5baf084-c252-431d-a104-719416325bd7/49985288087_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/bdiutt9iap3k8a6p/m0kuwiqazj1n3sde.jpg",FULL VIDEO: Fireworks occur during Pasadena City Council meeting
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49983725661_49983725885/49983725885/hf-uuid-4660e27a-1a28-4169-96a3-1930e93325e7/49983725885_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/at8mz88vi0fdsdzc/fps4e8b944auxr7i.jpg",VIDEO: Heated discussion of Pasadena COLA amendment ends with two councilmembers removed
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49983930055_49983930293/49983930293/hf-uuid-edbe5676-f19e-463f-b582-e5ad09bbede0/49983930293_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/vvbynbliqymf4jt0/3c2qwuzyjhoa8yyo.jpg",Houston Uber driver fatally shoots passenger
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49982411847_49982412050/49982412050/hf-uuid-89fcda4b-bc82-42de-ad4d-61fbe54d325c/49982412050_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ez7dnlnx6kxbr9in/5jct9ol4tw5g4dt4.jpg",Harris County Sheriff's Office deputy killed in crash
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49982370616_49982370880/49982370880/hf-uuid-83f9773c-e57b-4058-bb48-779b51cb602a/49982370880_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/f63duk7o9ohsrtsr/7t5d48slb82vx1qq.jpg",Houston weather: Breezy, mild weather ahead for Wednesday
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49982303651_49982303835/49982303835/hf-uuid-a51acf39-a250-4258-bcac-74012cb948e7/49982303835_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9qijuqk8d9h5vnrp/7rcvn1pucmliik10.jpg",Content creator reporting on potholes in Houston goes viral
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_49982255187_49982255393/49982255393/hf-uuid-0a5f639c-35a2-4f83-bf7c-780db19a3138/49982255393_lowres.mp4
-
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -3077,6 +3068,15 @@ https://hls.oxir.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live.yourtime.tv/hls/stream.m3u8
+
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/CeMf68L.png" tvg-id="OmideIranTV.us@SD",Omide Iran
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://oitnhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/oHmh5Jb.png" tvg-id="Shabakeh7.us@SD",Shabakeh 7
 #EXTVLCOPT:network-caching=2000
