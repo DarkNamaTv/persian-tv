@@ -1215,6 +1215,24 @@ https://t2hls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://hls.4utv.live/hls/stream.m3u8
 
+#EXTINF:-1 group-title="🎵 موسیقی" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/radiojavan.default.svg",Radio Javan TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://rjtvhls.wns.live/hls/stream.m3u8
+
+#EXTINF:-1 group-title="🎵 موسیقی" tvg-logo="https://www.parsatv.com/index_files/channels/avang.png",Avang TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://hls.avang.live/hls/stream.m3u8
+
 #EXTINF:-1 group-title="🎵 موسیقی" tvg-logo="",Navahang TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -1241,6 +1259,15 @@ https://hls.sunmusic.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://media.boni-records.com/index.m3u8
+
+#EXTINF:-1 group-title="🎵 موسیقی" tvg-logo="https://i.imgur.com/E65GQN9.png",DELUXE MUSIC
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 
 #EXTINF:-1 group-title="🎵 موسیقی" tvg-logo="",DELUXE MUSIC DANCE BY KONTOR
 #EXTVLCOPT:network-caching=2000
@@ -1403,6 +1430,54 @@ https://daq1pvcuhj77l.cloudfront.net/1/42efbea2d7734759a2caecbf21dd2d17/hls/976f
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a9e9ca087a5f433086b0708e43d03562/3029b660-823b-4c48-b137-b9d69a58be7c_thumb_001_HD.jpg",امیر گیتی: ترامپ می‌خواهد مطمئن شود اسرائیل بدون اجازه آمریکا اقدام نظامی نمی‌کند
 https://daq1pvcuhj77l.cloudfront.net/1/a9e9ca087a5f433086b0708e43d03562/hls/3029b660-823b-4c48-b137-b9d69a58be7c.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ah6wbeoah35cwdlf/2vgemgskoncxrou0.jpg",Houston attorney says his adopted dog saved his life
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50415107290_50415107482/50415107482/hf-uuid-cdfefd21-b8d3-4979-828b-bbb979177482/50415107482_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/4eot961jvoz0ybfh/6j74gv2dt3lcubyf.jpg",Houston weather: Overnight storms expected
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50414985067_50414985240/50414985240/hf-uuid-59c6d467-dc4a-4d49-998f-f84b97f6b657/50414985240_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/yazfe7kfk4bqxpzr/y1q4jqkpf1wr1qn8.jpg",Career criminal gets sweetheart deal in DWI crash
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50414120825_50414267511/50414267511/hf-uuid-23264b87-82cc-4461-b730-1dcc6200a6eb/50414267511_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/f89y9yx8r3q6tmd2/7248eg1zy06rlmyz.jpg",Film icon Clint Eastwood dead at 96
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50413123624_50413123901/50413123901/hf-uuid-a26545c2-7e8a-4673-96dc-c771456475c2/50413123901_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/q91jj7io0cmludnv/phi34eyf573ma813.jpg",Houston weather: Another round of storms project overnight
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50412923035_50412923213/50412923213/hf-uuid-bd46f225-2317-4f71-b67c-06c6976e6f4d/50412923213_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/pgy4svj17eqza0hv/grmm6wdpkfc3iwy0.jpg",Houston airports brace for holiday travel rush
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50412715840_50412716030/50412716030/hf-uuid-f522348f-0b29-43db-8366-6bfb9fefa3dc/50412716030_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/mkni1ura33ypx6rj/9ox8nc5xrh03n8vr.jpg",Outgoing Harris County judge reflects on tenure with FOX 26
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50411913816_50412283625/50412283625/hf-uuid-1164e845-7773-4277-acb1-721ff1d176c9/50412283625_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/e5krkulr3pfhu0la/ydkblpwy95vcznwq.jpg",Lina Hidalgo reflects on time as Harris County Judge | FULL INTERVIEW
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50411856957_50411857142/50411857142/hf-uuid-233fe2ff-59bb-4add-bc3d-2d65868d125a/50411857142_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/zmjw3dwmjrr5hk5u/pglwvmpncg388pm7.jpg",Tips to avoid online scams while holiday shopping
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50411268389_50411268626/50411268626/hf-uuid-8b81fef6-4c84-4c65-8608-af56bbd86537/50411268626_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/78l9hyhdic4bkfql/moj55zx2eswhxmoj.jpg",Suspicious packages sent to FOX 26 reporter's home
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50411002503_50411002721/50411002721/hf-uuid-2988c4c8-da3f-44b6-802d-e36a2755472b/50411002721_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9tey27pnmmh8e2l7/c5qnzpkmv54tzu2k.jpg",Houston weather: Tornado Watch until Tuesday night
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50408724750_50408724877/50408724877/hf-uuid-0516fd11-c322-4a41-9815-ff09c1350d2f/50408724877_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/tf1zoit92gpn8j08/rhzu73apbiyfcw8g.jpg",Two rounds of storms moving into Houston-area Tuesday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50407279536_50407279625/50407279625/hf-uuid-81cebecf-db09-4398-8112-ecdb8268e0f3/50407279625_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/nbkcs43nn3sxx35v/y6q83g8lkiimfzp6.jpg",12 Days of Christmas 2026: Day 10 with the Hixon family
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50407148127_50407148372/50407148372/hf-uuid-57012487-59b5-4473-90c1-d89ceb368dc8/50407148372_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ixkvi080qt1xe6h8/hoopbtw1v1iabtfo.jpg",Your Legal Questions: December 22, 2026
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50403014248_50403014367/50403014367/hf-uuid-9e076b60-3c2b-432f-84d6-3ca14918bb9e/50403014367_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/dlvhp417nwhx539e/ewa5kfyigvzngs1p.jpg",Houston weather: Strong storms arrive Tuesday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50401978515_50401978642/50401978642/hf-uuid-49c2545a-a90b-4d85-8fc6-95cd97e166b4/50401978642_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/5pln755hlm606uzm/zvzxt0qjbeqtwpsr.jpg",U.S. CUBA WAR? | D.C. Daily
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50401772333_50401875074/50401875074/hf-uuid-849c6fe6-e7fd-4f43-8bae-72e8f688a74f/50401875074_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/en7ab5lshndt9gt9/risgl55noegrz8er.jpg",Conroe family dodges babysitting scam
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50394910714_50394911010/50394911010/hf-uuid-b15dbb36-d491-4389-a03c-1f24baa7320f/50394911010_lowres.mp4
@@ -2255,54 +2330,6 @@ https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_5003418
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/e26hyw8x22nbd99y/8s5s0e95nhf27x0j.jpg",Man in custody after escaping Conroe hospital while in Montgomery County custody
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50033487332_50033487464/50033487464/hf-uuid-198092e9-10ad-4815-9fae-36db81f9d059/50033487464_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/5p6no6izvuhsj17y/lh2klg07ne0sqpeg.jpg",The Backstage Experience Assembles for Avengers: Doomsday with Thor, Captain America &amp; more!
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50026927823_50026927960/50026927960/hf-uuid-3c8bd216-baae-441c-b36a-5007bd5ad099/50026927960_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/atn631bwf83mp7k3/4k8new74zqqbcdg5.jpg",Houston Crime Stoppers raises concerns about teen violence after robbery at The Woodlands Mall
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50026625531_50026625768/50026625768/hf-uuid-d0c9a993-45b7-41ad-9f98-c7bf9855b48d/50026625768_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/vfc9poh1ejdesnzk/oh9f2ig77pg915ip.jpg",Houston weather: Warm day ahead on Friday
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50026544161_50026544261/50026544261/hf-uuid-8f94a24f-5573-4263-b011-d024a10b07d1/50026544261_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/rgqijo90so2gbkyg/l2bum76rszdlt6kv.jpg",Witness describes brazen robbery at The Woodlands Mall
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50025463793_50025464132/50025464132/hf-uuid-867b2232-8799-4c97-93dd-0137e4dd0511/50025464132_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/f2l5abnaukrmnjwv/jqr0ayi5chcfttrk.jpg",Witnesses talk with FOX 26 after Houston Fire Department medic unit was involved in crash
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50025358790_50025358993/50025358993/hf-uuid-342c3262-a568-4ad3-91df-9bfb00621ac0/50025358993_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/do24d9d7lmibaals/2k56nscavms452wd.jpg",Houston weather: Thursday night Tornado Watch
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50024284254_50024284399/50024284399/hf-uuid-c9fdeda6-c395-43a5-b229-a17a6b8a0c40/50024284399_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ds2xe5twtxdx0mcu/8elx0yvyp2xlpk0w.jpg",Addressing domestic violence during the holidays
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50022769174_50022769539/50022769539/hf-uuid-a6ee9b52-a956-4b35-860b-7bdff66735ff/50022769539_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/wvbhmaxd3bxmd8lw/h74c0owkwx217bst.jpg",FULL INTERVIEW: FOX 26 talks with AVDA CEO about risks someone can face leaving a relationship
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50022669253_50022669649/50022669649/hf-uuid-49874d31-ec62-4191-b583-7b2b17044955/50022669649_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/57prlzmu8a7a5mf7/e60sie7d3jm223w3.jpg",Items stolen from LGBT-friendly church
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50022051912_50022052142/50022052142/hf-uuid-9e673e97-b82a-4e2d-8bfa-da93db173944/50022052142_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/z4ug8ar1w9h3ptuk/rbbrzil63hemdztp.jpg",EXECUTION SATURDAY | D.C. Daily
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50018014245_50018053347/50018053347/hf-uuid-f50244b2-184e-4f0a-8cf2-e6aee1bda3fa/50018053347_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/62futor5eojqram8/wc2krejm6fbsvu71.jpg",FULL: Texas Sen. John Cornyn farewell speech
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50015762018_50015762214/50015762214/hf-uuid-c48236a7-3b7d-4477-863e-a4e306767ef1/50015762214_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ucwx6e1zf14lpfnu/yg5prpxtup0h8e7b.jpg",HTX-tra: WeShare Health | SPONSORED CONTENT
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50014395317_50015494264/50015494264/hf-uuid-ecff9b09-28cd-4541-a8f3-7c5e02f4a0c4/50015494264_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ukz8u5967dkjb8do/wpz79d3ognq6safl.jpg",Houston weather: Severe storms possible Thursday
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50012721977_50012722068/50012722068/hf-uuid-14bf3743-7470-4225-9170-cebd6c50e9a0/50012722068_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/4m3ty0azm5zkbb50/wieaw092102owlv8.jpg",Self-Defense vs. Company Policy: Houston Uber Driver Fatally Shoots Passenger After Headlock Attack
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50006689341_50006689525/50006689525/hf-uuid-ace503a4-cdc3-4543-ae41-9adee26da6ca/50006689525_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ot2h1bsaejkicrae/g9yaszct7e7sd5ow.jpg",Politics Isn't the Problem: Why Generational Clashes Are Now the #1 Cause of Workplace Rudeness
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50006656533_50006656764/50006656764/hf-uuid-b1845a52-dc3b-4a12-bb32-a486469b6203/50006656764_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/6lp055b98asysx6y/yy30qcjgqz6gjpa3.jpg",Fair Reckoning or Cancel Culture? Heated Debate Over Dropping John Wayne’s Name From Airport
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50006633976_50006634213/50006634213/hf-uuid-53dc0df3-f0c3-4469-8806-b757c32822c5/50006634213_lowres.mp4
 
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
@@ -3267,15 +3294,6 @@ https://t2hls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 
-#EXTINF:-1 group-title="ایران" tvg-logo="https://i.ibb.co/JWXs7csN/en.png" tvg-id="IranJewishTV.ir@SD",Iran Jewish TV (720p)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
-
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir@SD",Mohabat TV (540p)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -3302,6 +3320,24 @@ https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/pla
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
+
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir@HD",RasoulallahTv (1080p)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir@HD",WiseHumanTv (1080p)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/aeS4Sjv.png" tvg-id="ICnet1.ca@SD",icnet 1
 #EXTVLCOPT:network-caching=2000
@@ -3338,6 +3374,15 @@ https://ic3hls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://klmhls.wns.live/hls/stream.m3u8
+
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/tucTC1O.jpg" tvg-id="MohabatTV.us@SD",Mohabat TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://mohabathls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/VTLQeul.png" tvg-id="Sat7Pars.cy@SD",Sat7 Pars
 #EXTVLCOPT:network-caching=2000
