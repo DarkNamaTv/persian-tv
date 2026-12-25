@@ -1044,6 +1044,15 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 
+#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
+
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -1421,6 +1430,24 @@ https://daq1pvcuhj77l.cloudfront.net/1/c596da20d9664b1c9a99c5ee0a2111c7/hls/4e77
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/3060c6f0b1bd411385346356ce075c79/5933f82d-50c7-4baf-b86c-44da36be5219_thumb_001_HD.jpg",سرخط خبرهای پنج‌شنبه ۳ دی
 https://daq1pvcuhj77l.cloudfront.net/1/3060c6f0b1bd411385346356ce075c79/hls/5933f82d-50c7-4baf-b86c-44da36be5219.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/miqkdzdtm1r1bjd4/ybbir1dk5d3wi9yd.jpg",Trae Tha Truth hosts community event for the holidays
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50451033663_50451103375/50451103375/hf-uuid-3a92f4a2-00ed-475b-91da-c7e2d76c7693/50451103375_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/jv5egqj8hesjxu4g/360w2n5vprv8116t.jpg",12 Days of Christmas 2026: Day 12 with the Richardson family
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50448579857_50448580163/50448580163/hf-uuid-54f27993-c8a7-439f-9cb7-3ae37dca8318/50448580163_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/5q0b84qiwyik5jq3/coa0ojbs65pe297r.jpg",48th Annual Christmas Eve Super Feast continues to serve Houston
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50447300881_50447301036/50447301036/hf-uuid-10870990-1c3c-44b9-b60c-ae780406553f/50447301036_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/x5h9bilqvgdaos5l/ottz32vv7hfz2bnp.jpg",Pancho Claus returns for his annual toy giveaway
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50447131714_50447131839/50447131839/hf-uuid-7a9418e4-c8ed-4d3f-a73e-5d81ecda1f75/50447131839_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ri0fo0mfcacrp2pc/ghwktyh84dsg385c.jpg",Your Legal Questions: December 24, 2026
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50443493356_50443493505/50443493505/hf-uuid-9af209a1-3290-424a-91e8-59806a7d74d7/50443493505_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/txf2jx9b8iypbsst/htxvpulr1zc90h7k.jpg",Houston weather: Chilly Christmas Eve ahead with some sunshine
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50442896607_50442896714/50442896714/hf-uuid-1ab07fff-4e21-410d-bceb-a3c4c54d58e1/50442896714_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/bw10hridc53uxidr/8s3psq3fmrugzvre.jpg",Houston weather: Back-to-back freeze alerts
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50435042216_50435042370/50435042370/hf-uuid-b463cd5a-6acd-4f6d-afbc-ae5b3c045753/50435042370_lowres.mp4
@@ -2304,24 +2331,6 @@ https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_5008008
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/7kpb3ft2y18vr6it/vdohv6g7iio7mb7m.jpg",Foodies &amp; Friends - Elizabeth Stone Christmas
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50047218244_50047400125/50047400125/hf-uuid-64bcbf14-6656-4779-8d96-0b6086c59450/50047400125_lowres.mp4
 
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/q8m6yvr421hz2h4n/3vywwqznm08vwa0g.jpg",Houston weather: Dec. 6 morning forecast
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50075346529_50075346649/50075346649/hf-uuid-a19fe58a-254a-4ff4-ad23-f8f2e80b2932/50075346649_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/exu13g4c8md7ugnt/rwqjkfe8tckcs7kb.jpg",Houston weather: Dec. 5 overnight forecast 
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50066099852_50066100498/50066100498/hf-uuid-fa23a992-8eb1-468d-9471-5e5e634d4a3b/50066100498_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/o0xzxsvf1rr7osx4/f0cs4x1p4qxan3rw.jpg",Reported shooting at Deerbrook Mall prompts heavy police presence
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50065531239_50065531447/50065531447/hf-uuid-c85e92af-1898-4482-992e-43568b98162e/50065531447_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/sdy9d2lemvoe3cdd/xappges05aisv7rr.jpg",Houston weather: Sunday morning rain, cooler temps after
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50063462359_50063462505/50063462505/hf-uuid-71928c14-2aeb-4ac9-b661-75143c4953b9/50063462505_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/o6dfkh5xdk9ju3i8/pu2m6vzo825nh7t4.jpg",Teddy bears prepped for hospital patients
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50063395413_50063395629/50063395629/hf-uuid-8c40cb7a-2726-4d8b-a811-7a1505747ad6/50063395629_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/na1lbc3ymkib42fc/i0wn9urqkq2nd69k.jpg",Fort Hood victims and families speak after Hasan's execution
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50062529485_50062529587/50062529587/hf-uuid-0e433e2b-e455-4a92-be08-8e32b5610c68/50062529587_lowres.mp4
-
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -2978,15 +2987,6 @@ https://live.presstv.co.uk/hls/presstv.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="ایران" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-id="PressTVFrench.ir@SD",Press TV French
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-http://edge02.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/TmqComb.png" tvg-id="VoATVPersian.us@SD",VOA Persian
 #EXTVLCOPT:network-caching=2000
