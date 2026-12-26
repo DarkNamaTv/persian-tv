@@ -1044,15 +1044,6 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -1451,6 +1442,33 @@ https://daq1pvcuhj77l.cloudfront.net/1/baa2bf9194a94bae82b7eb384d013520/hls/2f3a
 
 #EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/768f133f791d46f79f1bf82ba239ae04/729562a7-02e3-44e6-bcda-1f983908e177_thumb_001_HD.jpg",اقدام بی‌سابقه نتانیاهو هم‌زمان با دیدار  ترامپ و آیزنکوت درباره ایران
 https://daq1pvcuhj77l.cloudfront.net/1/768f133f791d46f79f1bf82ba239ae04/hls/729562a7-02e3-44e6-bcda-1f983908e177.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/123nykwgdw0c6uxb/i5f6df6ivurhwv39.jpg",Houston weather: Dec. 25 overnight forecast 
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50473435905_50473436004/50473436004/hf-uuid-7a0b1631-7199-43df-ae48-beb90c28c58a/50473436004_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/m0hcleek5umjas0j/jjk6ctgzh4ck8dpe.jpg",Man killed by bullet through window on Christmas in Southeast Houston
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50473318336_50473318561/50473318561/hf-uuid-c142c323-ff3e-456d-9e1b-786c859fe835/50473318561_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/u4fv5yd26ztxsnb9/iioqnzn0d500lyj3.jpg",The Backstage Experience Holiday Special with Dwayne Johnson, Kevin Hart, Zendaya &amp; more!
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50471552826_50471552938/50471552938/hf-uuid-7210e827-173b-415f-9bf7-78f519f06036/50471552938_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/4y3bwf3cgiorkp4o/7omv4a036pteowr4.jpg",Houston weather: Comfortable Christmas Day, warmer Saturday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50470727441_50470727554/50470727554/hf-uuid-c0118de3-a610-4cfe-a8aa-21d6c70c10c5/50470727554_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/selnn2bbshtznnsb/xrqvdg0idez2cdmb.jpg",Foreign exchange student's first Christmas in Texas
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50470330085_50470330280/50470330280/hf-uuid-ce1c901a-2417-4000-98fc-edfb8aacff24/50470330280_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/vup3o10mn6h0ece9/1z6bxs5c9i67pahi.jpg",Houston mother's reminder about the dangers of drunk driving
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50470218727_50470218916/50470218916/hf-uuid-4e61dfd9-3fa7-4aab-aaf3-1275456d130a/50470218916_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/5o63oznndizury8m/7yza4vbs0hyxig45.jpg",FULL: Mother honors daughter, drunk driving victims with Angel Trees
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50468627328_50468627500/50468627500/hf-uuid-15dffc31-6388-4394-9a8c-892919029ae4/50468627500_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/hqj00p156r36wkgz/hsvo0ajbctjmls37.jpg",Houston weather: Sunny, chilly Christmas Day
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50464694759_50464694877/50464694877/hf-uuid-8a026eb4-ab7d-420f-b70a-f68f01ec58de/50464694877_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/guxjcqrog31g84io/2pn4dvg82ajr3fsr.jpg",Fulshear family searching for Katy Mills mall Santa
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50454813525_50463982129/50463982129/hf-uuid-f9d4508e-51a0-4da0-8446-6c3235f72e9b/50463982129_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/miqkdzdtm1r1bjd4/ybbir1dk5d3wi9yd.jpg",Trae Tha Truth hosts community event for the holidays
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50451033663_50451103375/50451103375/hf-uuid-3a92f4a2-00ed-475b-91da-c7e2d76c7693/50451103375_lowres.mp4
@@ -2325,33 +2343,6 @@ https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_5008297
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/knjmkfbww4qmv1io/vc0hshxi7gkvfd31.jpg",Nvidia CEO grilled by US senators | What's Your Point?
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50082871970_50082872440/50082872440/hf-uuid-2f77316e-8e2e-4e09-9a9f-e8bfeda6603f/50082872440_lowres.mp4
 
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/8oqur1yi069spjuf/8doolpx7bk6z3tl0.jpg",Trump signs bill to speeding up energy project permits | What's Your Point?
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50082694611_50082694740/50082694740/hf-uuid-a43ecb1b-5f60-43c8-b0bc-43bf29b7f3ec/50082694740_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/o47pk54xb007ruza/oia0ppmabax85eyh.jpg",Rep. Hunt's ambassador nomination on pause | What's Your Point?
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50082225516_50082225681/50082225681/hf-uuid-4bc14a31-a57c-4746-b3c6-884720222766/50082225681_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/o2nd0eeex3hiflzu/xmu5f93n8wn5ckib.jpg",Sen. John Cornyn's gives farewell on Senate floor | What's Your Point?
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50081875599_50081876341/50081876341/hf-uuid-ea5ea008-59c6-4e44-b06c-473deb70e33a/50081876341_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/22fgx6gqr44i4dvo/j11iwifnrv8ok73w.jpg",Fort Hood shooter Nidal Hasan executed by firing squad | What's Your Point?
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50081450530_50081450682/50081450682/hf-uuid-1ea72c5c-a155-434b-b69d-c3d5ae67a441/50081450682_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/16midgl2tckwjo9k/h4fgus4jdrd51rcf.jpg",Could Hinojosa's money promises come true? | What's Your Point?
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50081211342_50081211504/50081211504/hf-uuid-defe5928-82a3-46fc-91b1-974edf4ab048/50081211504_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/3kwkmf522i20aocr/toza2p0gdpen2yol.jpg",What's Your Point? Overtime | Dec. 6, 2026
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50080350542_50080350666/50080350666/hf-uuid-2d88a344-5b60-4c4a-9c87-a19f78c07208/50080350666_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ezlm52eyf74l2l6o/i45tfhmxzkzwqhoi.jpg",Fort Hood execution, SCOTUS on assault weapon ban, Fifth Ward cancer cluster, and more | What's Your
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50074537038_50080254619/50080254619/hf-uuid-b68c52ce-39ae-47d0-b1ed-1de29560e4a8/50080254619_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/caxcn4gmaguc06rh/6ufio7mg9xc12j8f.jpg",Houston Injury Report: December 6, 2026
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50080081754_50080081966/50080081966/hf-uuid-a2229633-b465-47db-b31c-a82ea71b34cb/50080081966_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/7kpb3ft2y18vr6it/vdohv6g7iio7mb7m.jpg",Foodies &amp; Friends - Elizabeth Stone Christmas
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50047218244_50047400125/50047400125/hf-uuid-64bcbf14-6656-4779-8d96-0b6086c59450/50047400125_lowres.mp4
-
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -3009,6 +3000,15 @@ https://live.presstv.co.uk/hls/presstv.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
 
+#EXTINF:-1 group-title="ایران" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-id="PressTVFrench.ir@SD",Press TV French
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://edge02.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
+
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/TmqComb.png" tvg-id="VoATVPersian.us@SD",VOA Persian
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -3315,6 +3315,15 @@ https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 
+#EXTINF:-1 group-title="ایران" tvg-logo="https://i.ibb.co/JWXs7csN/en.png" tvg-id="IranJewishTV.ir@SD",Iran Jewish TV (720p)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
+
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir@SD",Mohabat TV (540p)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -3341,24 +3350,6 @@ https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/pla
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
-
-#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir@HD",RasoulallahTv (1080p)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
-
-#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir@HD",WiseHumanTv (1080p)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/aeS4Sjv.png" tvg-id="ICnet1.ca@SD",icnet 1
 #EXTVLCOPT:network-caching=2000
