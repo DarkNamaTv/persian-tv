@@ -12267,15 +12267,6 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -12383,24 +12374,6 @@ https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBC2800005X4_20260623T015135SQUARE.png",India Today
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://jmp2.uk/stvp-INBC2800005X4
-
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBC2800001D8_20260623T015302SQUARE.png",NDTV 24X7
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://jmp2.uk/stvp-INBC2800001D8
 
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/nhk-world-hd-int.png",NHK World Full HD
 #EXTVLCOPT:network-caching=2000
@@ -12528,46 +12501,103 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/2f2a6ca96c28425ca20c305a248d12cd/074e1e0d-adc8-47a1-9a7c-26075459d619_thumb_001_HD.jpg",اسرائیل در سال ۲۰۲۶؛ از جنگ ۴۰ روزه با جمهوری اسلامی تا پایان نخست‌وزیری نتانیاهو
-https://daq1pvcuhj77l.cloudfront.net/1/2f2a6ca96c28425ca20c305a248d12cd/hls/074e1e0d-adc8-47a1-9a7c-26075459d619.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/52f0d26714d64b07a3a615639fd56030/fa39cdba-257e-436c-a2c0-d58506d1a132_thumb_001_HD.jpg",حسین علیزاده: ادعای دیدار مرعشی با ویتکاف نشان‌دهنده اختلافات جناحی در جمهوری اسلامی است
+https://daq1pvcuhj77l.cloudfront.net/1/52f0d26714d64b07a3a615639fd56030/hls/fa39cdba-257e-436c-a2c0-d58506d1a132.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/5e6157172f924d19a153b4e296bb8b17/17b569b8-b5b0-4158-bb5a-bd552116954a_thumb_001_HD.jpg",سیل در پایتخت پاراگوئه ده‌ها هزار نفر را آواره کرد
-https://daq1pvcuhj77l.cloudfront.net/1/5e6157172f924d19a153b4e296bb8b17/hls/17b569b8-b5b0-4158-bb5a-bd552116954a.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/89e41cc1a44542f3b27d42f65b5f339b/782d5d75-2f67-4c7a-a2a8-ae4a4b5d80a7_thumb_001_HD.jpg",استفاده جمهوری اسلامی از شبکه‌های تبهکار در اروپا، در سال ۲۰۲۶
+https://daq1pvcuhj77l.cloudfront.net/1/89e41cc1a44542f3b27d42f65b5f339b/hls/782d5d75-2f67-4c7a-a2a8-ae4a4b5d80a7.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c03f2e7daef74f2fbf107b57a5d4f65d/f0899ddc-178e-4841-bc3f-11ff83e5ac7f_thumb_001_HD.jpg",دولت استرالیا به ایران‌اینترنشنال: جمهوری اسلامی همچنان عاملی بی‌ثبات‌کننده است
-https://daq1pvcuhj77l.cloudfront.net/1/c03f2e7daef74f2fbf107b57a5d4f65d/hls/f0899ddc-178e-4841-bc3f-11ff83e5ac7f.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/b4dd971a3ba04ecbbeb2e1cafe472788/c48c353e-d63e-4933-8ebe-886af0d54247_thumb_001_HD.jpg",افزایش ۵۵ درصدی ارزش مجوزهای صادرات تسلیحات آلمان نسبت به رکورد پیشین
+https://daq1pvcuhj77l.cloudfront.net/1/b4dd971a3ba04ecbbeb2e1cafe472788/hls/c48c353e-d63e-4933-8ebe-886af0d54247.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/270e8ad34d674dbd8aa447306cd0b304/7907467c-08f5-47ae-9c4b-4fdf710c6b38_thumb_001_HD.jpg",نگرانی از اجرای قریب‌الوقوع حکم اعدام امیرحسین اکبری منفرد
-https://daq1pvcuhj77l.cloudfront.net/1/270e8ad34d674dbd8aa447306cd0b304/hls/7907467c-08f5-47ae-9c4b-4fdf710c6b38.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/66faf3f944484f1d96a0cd3da9545ee6/ffbe2adc-530d-492e-b3ba-f283fce34c97_thumb_001_HD.jpg",واکنش کشورهای آسیا و اقیانوسیه به حمله آمریکا به کوبا
+https://daq1pvcuhj77l.cloudfront.net/1/66faf3f944484f1d96a0cd3da9545ee6/hls/ffbe2adc-530d-492e-b3ba-f283fce34c97.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/4054c385be2642edb681c5d1541d9762/d44fd788-d30d-44a9-afec-2de660a94eca_thumb_001_HD.jpg",گردهمایی ایرانیان کلگری همزمان با سالگرد آغاز انقلاب ملی شیر و خورشید
-https://daq1pvcuhj77l.cloudfront.net/1/4054c385be2642edb681c5d1541d9762/hls/d44fd788-d30d-44a9-afec-2de660a94eca.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c419eb226d08415fb5fb12b6e621a5e6/d135bc6d-4240-446f-ac69-842ec555d3ad_thumb_001_HD.jpg",شهرام خلدی: ترامپ به تصمیم‌گیری برای عملیات نهایی علیه جمهوری اسلامی نزدیک شده است
+https://daq1pvcuhj77l.cloudfront.net/1/c419eb226d08415fb5fb12b6e621a5e6/hls/d135bc6d-4240-446f-ac69-842ec555d3ad.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/430092bac4f74d6ca1692a6d7bbefb87/d9e94ad0-b818-4ed0-b2e6-c7939b8cbe9e_thumb_001_HD.jpg",روزبه بولهری: مطالبات تجمع‌های اعتراضی دیگر صرفا صنفی نیست
-https://daq1pvcuhj77l.cloudfront.net/1/430092bac4f74d6ca1692a6d7bbefb87/hls/d9e94ad0-b818-4ed0-b2e6-c7939b8cbe9e.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/4f51709b54c04a6897b728e3c176f1c4/e4e28a8f-e321-4a09-83e7-a5552e7bf87e_thumb_001_HD.jpg",۴ زندانی خارجی اوین در نامه‌ای سرگشاده خواستار کمک برای آزادی خود شدند
+https://daq1pvcuhj77l.cloudfront.net/1/4f51709b54c04a6897b728e3c176f1c4/hls/e4e28a8f-e321-4a09-83e7-a5552e7bf87e.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6b6f9bfaf3e04638bd21fca6f5119120/d2f35120-541f-4975-a165-3b411192e6c1_thumb_001_HD.jpg",اخبار بامدادی | دوشنبه ۷ دی
-https://daq1pvcuhj77l.cloudfront.net/1/6b6f9bfaf3e04638bd21fca6f5119120/hls/d2f35120-541f-4975-a165-3b411192e6c1.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/02b4d26d4a744f999664149125364a38/4c6832dd-c6ef-4586-ad8f-6130b230f638_thumb_001_HD.jpg",لیبرمن: جمهوری اسلامی دشمن مشترک اسرائیل و مردم ایران است
+https://daq1pvcuhj77l.cloudfront.net/1/02b4d26d4a744f999664149125364a38/hls/4c6832dd-c6ef-4586-ad8f-6130b230f638.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/333535bae479420a978dc6201170b59e/689022bb-f74e-4c3e-adf8-560ef4832eba_thumb_001_HD.jpg",سیامک آرام: رویارویی نظامی سوم دورتر نشده، بلکه نزدیک‌تر شده است
-https://daq1pvcuhj77l.cloudfront.net/1/333535bae479420a978dc6201170b59e/hls/689022bb-f74e-4c3e-adf8-560ef4832eba.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/b9a5abac6465413dad0cc29934edafc7/9d722703-e880-4f9b-849e-33691969fb6c_thumb_001_HD.jpg", اخبار بامدادی | سه‌شنبه ۸ دی
+https://daq1pvcuhj77l.cloudfront.net/1/b9a5abac6465413dad0cc29934edafc7/hls/9d722703-e880-4f9b-849e-33691969fb6c.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/bfafc9b11c1e417ebfd7bb2fd340f1b9/9ff1a03a-e21c-4672-b0af-1fc32aebab25_thumb_001_HD.jpg",محمد قائدی: بسیج خیابانی آخرین ابزار حزب‌الله برای فشار بر دولت لبنان است
-https://daq1pvcuhj77l.cloudfront.net/1/bfafc9b11c1e417ebfd7bb2fd340f1b9/hls/9ff1a03a-e21c-4672-b0af-1fc32aebab25.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/0b577fa270fc4dd8a35b2107cdb104a6/fb8b5936-dec4-47a4-835c-0fc250039124_thumb_001_HD.jpg",فرزین ندیمی: آمریکا انتقال تسلیحات جمهوری اسلامی به حوزه کارائیب را تحمل نخواهد کرد
+https://daq1pvcuhj77l.cloudfront.net/1/0b577fa270fc4dd8a35b2107cdb104a6/hls/fb8b5936-dec4-47a4-835c-0fc250039124.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a3167ecda0d04182bdaf1ce40e0b1cd1/f6693016-807c-4135-9b18-5a6a03371705_thumb_001_HD.jpg",تشدید تنش‌ها در لبنان پس از کشته شدن فرمانده ارشد حزب‌الله
-https://daq1pvcuhj77l.cloudfront.net/1/a3167ecda0d04182bdaf1ce40e0b1cd1/hls/f6693016-807c-4135-9b18-5a6a03371705.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/d689eae196ee4542b749f4399dd32bb5/aea6d6a4-f33a-4edc-8794-48c6d1f1bae3_thumb_001_HD.jpg",امیر گیتی: آمریکا راهبردی مشابه کوبا را در قبال جمهوری اسلامی دنبال می‌کند
+https://daq1pvcuhj77l.cloudfront.net/1/d689eae196ee4542b749f4399dd32bb5/hls/aea6d6a4-f33a-4edc-8794-48c6d1f1bae3.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/eba2449132a040c1bc0978cbd0ddb24a/fab19d69-e2d7-4fc3-8988-c2ff7d9bb121_thumb_001_HD.jpg",امیر گیتی: آمریکایی‌ها می‌خواهند بدانند در ایران باید با چه کسی صحبت کنند
-https://daq1pvcuhj77l.cloudfront.net/1/eba2449132a040c1bc0978cbd0ddb24a/hls/fab19d69-e2d7-4fc3-8988-c2ff7d9bb121.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a2466a01efea4600ba460d9015e80f80/ec92d70e-4153-4a21-9964-a7ca258399f8_thumb_001_HD.jpg",سرخط خبرهای سه‌شنبه ۸ دی
+https://daq1pvcuhj77l.cloudfront.net/1/a2466a01efea4600ba460d9015e80f80/hls/ec92d70e-4153-4a21-9964-a7ca258399f8.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6f7ec0b7398c4601b767d9ae504cfad7/1ecaf83e-2b82-4b8e-99b5-83c8a16f233d_thumb_001_HD.jpg",سرخط خبرهای دوشنبه ۷ دی
-https://daq1pvcuhj77l.cloudfront.net/1/6f7ec0b7398c4601b767d9ae504cfad7/hls/1ecaf83e-2b82-4b8e-99b5-83c8a16f233d.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/8b4bb8e6d8f34554b68cf26c39ab3487/5416a1ac-2b7a-4113-a5fa-74bcef0f0477_thumb_001_HD.jpg", اخبار شبانگاهی | سه‌شنبه ۸ دی
+https://daq1pvcuhj77l.cloudfront.net/1/8b4bb8e6d8f34554b68cf26c39ab3487/hls/5416a1ac-2b7a-4113-a5fa-74bcef0f0477.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/v07qsxsq0nbb6f2j/b2uow31g4bq2uuwy.jpg",Houston weather: Milder temperatures on the way
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50533017324_50533017430/50533017430/hf-uuid-9127b1d8-659b-4c2d-8a2a-8c6e3a2ac227/50533017430_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/zdibz2rdx6v8350i/g5sr98vdoxm0h41b.jpg",District Attorney's Office wanted high bond for convicted felon, judge had different plans
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50532954511_50532954655/50532954655/hf-uuid-b5923119-4782-4a47-9491-bc7478b6691f/50532954655_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/mt9cucna0dnn3etu/127q9y0macx863bn.jpg",H-Town Goes Country?! Shazam Conner Drops "Back It Up For Love (Rodeo)" + Dance Contest!
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50531782832_50531783582/50531783582/hf-uuid-2b63f4b5-0129-4e5f-83a1-f20d02b73495/50531783582_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9v9xlnx4s5mcue8g/0i6sy5cbxveywk7e.jpg",MUST WATCH: Kiland aka Mr. Houston Performs "You For Christmas"! | The Isiah Factor: Uncensored
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50531759304_50531759498/50531759498/hf-uuid-b0166baf-d701-4fcd-b4c3-2eaafc96d06b/50531759498_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/pqbzcz1ck9wceimn/hfa8quikpqaj6z19.jpg",Looking Back at 2026: Our Guests React to Their Most Talked-About Factor Segments
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50531728071_50531728297/50531728297/hf-uuid-5da57e6b-686f-4840-9ff1-a279751c694e/50531728297_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/lbe9s3pcmwalp21x/par0nldsyw7ll9kk.jpg",The True Spirit of Christmas: Giving Back to Houston’s Unhoused Community
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50531636771_50531636974/50531636974/hf-uuid-6d82fa57-61a0-486b-a62f-9f186544a8cf/50531636974_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/mg3brclzdopv05bb/7ourizfqqjn6366q.jpg",2026 Pop Culture Recap: The Biggest Viral Stories &amp; Celebrity Drama of the Year!
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50531587303_50531587506/50531587506/hf-uuid-86d2b385-8922-4203-8618-858be2d03e0e/50531587506_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/k8xbm12y1dcfzikl/rw92l7ibc6ordfjy.jpg",Still Need Christmas Day Dinner in Houston? These Local Spots Are OPEN!
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50531546191_50531546492/50531546492/hf-uuid-1157340b-00c9-4262-aecf-e3b822372f5f/50531546492_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/nhhxbk5wl5w5urg3/ues3mhmacznlaugq.jpg",Texas Turned Blue?! Our Political Crew Breaks Down the Biggest Political Shocks of 2026 
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50531496634_50531496846/50531496846/hf-uuid-fe16f372-3aea-4549-8b33-cf4b5522e4f6/50531496846_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/3cgvcochuqy7px5c/vosjwpu41yz2yfix.jpg",A Powerful Christmas Eve Message You Need to Hear Right Now | FOX26 Houston
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50530440404_50531414065/50531414065/hf-uuid-6c089999-12f6-4622-8111-33da0f099735/50531414065_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ib9bh92vhmdmmvkw/u93uwrhuntuh7vmx.jpg",Expert reacts to U.S. strike on Cuba
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50531107463_50531107679/50531107679/hf-uuid-26ef650f-801d-4823-ac1d-19db5a9bd695/50531107679_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/llxjw7c7yy84o3y4/ddgydq7yuy9gvg38.jpg",U.S. launches military strikes against Cuba
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50529934132_50529934341/50529934341/hf-uuid-9cc7209a-c0ff-43ab-bd53-e4cc748fbcaf/50529934341_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/kk2n3b2rhsk048ge/37spiw3bgzvnz2t0.jpg",Houston weather: Milder temperatures on the way for Tuesday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50529802250_50529802388/50529802388/hf-uuid-6af908bd-1d5b-49bf-8e09-62b165a9accf/50529802388_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/rqbvgcy6g7km7b1g/e0qevjlg5sy6xq6w.jpg",Houston-area community reacts to strike on Cuba
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50529715008_50529715308/50529715308/hf-uuid-847950f2-1be4-41e5-8b05-20a4c3ddc1bf/50529715308_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/88lewenvc63vlk5h/jpdiw4xehwatx43v.jpg",Houston police release body-worn camera video following deadly shooting
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50528664646_50528664968/50528664968/hf-uuid-2956b766-8681-4826-a333-f3de0c0ac92f/50528664968_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/0rjfe39cn1ype0xu/w8j8f8r1dj7bq68k.jpg",U.S. STRIKES CUBA | D.C. Daily
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50528208742_50528251938/50528251938/hf-uuid-4212d728-5c63-4953-9b7c-1a4ba44e39bb/50528251938_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/84atokimyqaoeeo8/8cducz22zno5oktz.jpg",Train derails in Baytown
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50523165203_50523165380/50523165380/hf-uuid-2fea4df6-f5b6-4dcd-8f36-9e5f34e8cd50/50523165380_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/03xj3gri2xn25fik/680ssxvbopf9ymme.jpg",Houston weather: Sunny, cool Monday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50522020539_50522020685/50522020685/hf-uuid-254729fc-e147-463e-9232-62fe37eb8450/50522020685_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/roomaog8kq8mfm8q/3o3fotp87gyk0483.jpg",President Trump says US has launched strikes on Cuba
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50520810368_50520810683/50520810683/hf-uuid-d8e9381b-5300-44d6-ac10-031df0ad1b3d/50520810683_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/je6hvfrh1kgki5j0/t0h9dckj2prw4wi3.jpg",Houston weather: Dec. 27 overnight forecast
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50513214557_50513214683/50513214683/hf-uuid-9bec7d53-f917-4daa-b139-171ac592cccc/50513214683_lowres.mp4
 
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/le35gpxhjnumv8b8/ar26tx99qsh07x88.jpg",Museum District in Houston hosts Kwanzaa game gay
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/le35gpxhjnumv8b8/ar26tx99qsh07x88.jpg",Museum District in Houston hosts Kwanzaa game day
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50511959018_50511959173/50511959173/hf-uuid-1f7ec957-e2ed-4ab5-aca8-3cb38b73c9f4/50511959173_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/7wzeutz4zoy36kip/djw9axbtmws2g5vu.jpg",Trae Tha Truth, Ice Man Nick host a holiday snow day
@@ -13407,63 +13437,6 @@ https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_5012414
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/m0g8vdh43uyngzw7/bvfvlvpm777q5gat.jpg",Missouri City annexes Sienna MUD No. 3
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50124086709_50124086956/50124086956/hf-uuid-2c101665-6f44-4a6c-91b1-d2fee4079898/50124086956_lowres.mp4
 
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/bm71deaau8n4p0zo/kkzbwnzkq6i03eoj.jpg",Arrest warrant issued for woman in connection to Katy mother's disappearance
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50123930254_50123930444/50123930444/hf-uuid-fe61893b-c82f-4e8b-96ed-4c26f9df99b9/50123930444_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ha2zd8ni10737lkz/rochxk8kz7dyqzbz.jpg",Trae tha Truth launches new grocery pantry at Houston's Kashmere High School
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50121336542_50121432687/50121432687/hf-uuid-ced01fa5-63fa-47ad-95e0-d461431e2e72/50121432687_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/vbe6out2mn0pdhtw/xdgfzzepbgxaurk8.jpg",Hinojosa swears in Texas Supreme Court Justice
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50119127169_50119292044/50119292044/hf-uuid-e83019d0-d48e-41da-9848-2a1cec8a8038/50119292044_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/19d0mm27e5eoqp3w/6om6qrs1t9oco8uc.jpg",GOVT SHUTDOWN: 3 DAYS | D.C. Daily
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50118693462_50118761994/50118761994/hf-uuid-55ff3280-76fd-47e5-846e-117ac663fba0/50118761994_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/2jdx89t40m6ye8zs/2zt8m4gcldojud7n.jpg",Texas' school voucher program open Dec. 8
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50118183931_50118184121/50118184121/hf-uuid-1353b6ca-2767-4c5b-86af-60eb29b32e85/50118184121_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/0a41vn1dtoycfsp0/4y50mnrumhmuw3vp.jpg",PVAMU Athletics Director on football team's second trip to Celebration Bowl
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50117128256_50117128378/50117128378/hf-uuid-6b3d938c-82ec-4c22-a406-b1f7b35d5bba/50117128378_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/491ha8m52mehcsp9/qzd1mszf80pr2s5y.jpg",Your Legal Questions: December 8, 2026
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50114588326_50114588427/50114588427/hf-uuid-ec4e2fce-4c3c-4ee3-a894-8d9804563a7a/50114588427_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/6zuiqo7jhhngpdme/yiokli88rdwd63bv.jpg",Houston weather: Cloudy Tuesday with chilly temperatures
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50113832270_50113832368/50113832368/hf-uuid-dbdf021a-025f-490c-87e0-0a9c1e1a3c61/50113832368_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/xcjflnjlvwrtkbbv/hpha6m5jjswt8s8p.jpg",Influencers in the Gym: Workout or Photo Shoot?
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50107939375_50107939557/50107939557/hf-uuid-adde93cc-145e-4c10-a047-e5c5c97afd22/50107939557_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ly4kc7we4p10fcyb/z4tp1pb1kgfg57g0.jpg",New Tax Rules: What's Changing for Your 2026 Return
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50107907935_50107908139/50107908139/hf-uuid-9fb0794d-6d4b-4b91-bed3-214c58072a8a/50107908139_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/5ni2jzjf9eypz85b/fodesrtdvyc4tq90.jpg",Holiday Party Etiquette: Don't Be Monday's Gossip
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50107886501_50107886686/50107886686/hf-uuid-e4e3c9d4-c217-4f71-9a49-439fe9f3d643/50107886686_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/lty154sj56qwqil9/t6io3ikhagi3hi1q.jpg",MJ's "Thriller" Jacket Sells for $13.3 Million
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50107858257_50107858434/50107858434/hf-uuid-9d38e110-fa74-4928-a2d5-476027509509/50107858434_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/l62fiiras21oesg7/avs7vgk7ud9lm8wu.jpg","Baba Was a Rolling Stone": From Palestine's First Rock Band to Texas
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50107811222_50107811416/50107811416/hf-uuid-fd26c940-e3c9-4e59-a3be-710fa3b1b97d/50107811416_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/3h8u9xzl9fg94k9g/rtklyohibv6vftab.jpg",Fort Hood Gunman Executed: A Survivor Speaks 
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50107334815_50107335174/50107335174/hf-uuid-ba72c297-48f3-4114-a2c6-b789e6a59ff5/50107335174_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/twe9mjath86mxg95/ytjzzcyzffra3kwi.jpg",Uncle Nearest Founders Indicted in Alleged $250M Fraud
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50107246334_50107246660/50107246660/hf-uuid-7bcd2695-7015-4abd-b03e-f243ae029ae2/50107246660_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/7gisk0qydmos8k9z/4wf9ccv8kxx571sq.jpg",Houston weather: Showers possible on Tuesday
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50107224228_50107224359/50107224359/hf-uuid-b3c4b220-6d01-4308-b01f-7ae1fb4eb31a/50107224359_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/9qmg2m1tbjy28xrv/x88hvscu19y3vbun.jpg",Teen shot, killed in Dickinson; family seeking answers
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50107167715_50107167996/50107167996/hf-uuid-74f72eaa-6719-43bf-9c83-2fb249a0b33f/50107167996_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/sh7p1ukik5p8m3r6/wihmwwfj6c2s139e.jpg",Dog owner targeted by AI scammers
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50106110271_50106110621/50106110621/hf-uuid-0bed4d89-2cb8-4fa0-be76-3e720ea99c80/50106110621_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/w7otp3toyux64kn3/0j04yxdwjelfo0kc.jpg",CAUGHT ON CAMERA: Argument ends with one man in the ICU, the other man on the run
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50104128529_50105027603/50105027603/hf-uuid-1f4804e8-516e-4cfb-a706-7f9414b85a01/50105027603_lowres.mp4
-
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -14112,6 +14085,15 @@ https://tv.iraniancongress.com/stream/tv.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live.presstv.co.uk/hls/presstv.m3u8
 
+#EXTINF:-1 group-title="ایران" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-id="PressTVFrench.ir@SD",Press TV French (1080p)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
+
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/TmqComb.png" tvg-id="VoATVPersian.us@SD",VOA Persian
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -14165,15 +14147,6 @@ https://hls.oxir.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live.yourtime.tv/hls/stream.m3u8
-
-#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/CeMf68L.png" tvg-id="OmideIranTV.us@SD",Omide Iran
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://oitnhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/oHmh5Jb.png" tvg-id="Shabakeh7.us@SD",Shabakeh 7
 #EXTVLCOPT:network-caching=2000
