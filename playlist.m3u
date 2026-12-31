@@ -12375,6 +12375,24 @@ https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 
+#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBC2800005X4_20260623T015135SQUARE.png",India Today
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://jmp2.uk/stvp-INBC2800005X4
+
+#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBC2800001D8_20260623T015302SQUARE.png",NDTV 24X7
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://jmp2.uk/stvp-INBC2800001D8
+
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/nhk-world-hd-int.png",NHK World Full HD
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -12501,59 +12519,98 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a8a14630fe6d445683bd77e9fbf81e65/5c584453-7488-461c-927c-6de088ce0892_thumb_001_HD.jpg",حملات گسترده روسیه به اوکراین هم‌زمان با برنامه مبادله ۱۴۰۰ اسیر جنگی
-https://daq1pvcuhj77l.cloudfront.net/1/a8a14630fe6d445683bd77e9fbf81e65/hls/5c584453-7488-461c-927c-6de088ce0892.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/8e8bb1947b6e4162924c9300954bfe3f/004b8be8-35c5-408a-9c7e-42bb5402bd01_thumb_001_HD.jpg",درخواست آمریکا از ترکیه برای توقف همه پروازهای مسافربری و تجاری با ایران
+https://daq1pvcuhj77l.cloudfront.net/1/8e8bb1947b6e4162924c9300954bfe3f/hls/004b8be8-35c5-408a-9c7e-42bb5402bd01.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/2d2f6460e2004c2b97879204d5f057ca/26d22ab7-bf0d-4ae1-a9f4-b4d82d02adc6_thumb_001_HD.jpg",افزایش نگرانی‌های امنیتی اروپا از فعالیت‌های جمهوری اسلامی در سال ۲۰۲۶
-https://daq1pvcuhj77l.cloudfront.net/1/2d2f6460e2004c2b97879204d5f057ca/hls/26d22ab7-bf0d-4ae1-a9f4-b4d82d02adc6.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/b73fa43b081340e09aa2b9bb1e954e83/45847e29-7e7b-4816-83f7-6189b2ca1341_thumb_001_HD.jpg",مئیر جاودانفر: اسرائیل برای احتمال حمله شیمیایی جمهوری اسلامی آماده می‌شود
+https://daq1pvcuhj77l.cloudfront.net/1/b73fa43b081340e09aa2b9bb1e954e83/hls/45847e29-7e7b-4816-83f7-6189b2ca1341.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/adcd8aff3cca402ab0714426d4af74eb/e659196c-2803-4cc4-ab09-179e14c0eb85_thumb_001_HD.jpg",روح‌الله رحیم‌پور: ترامپ به دنبال توافقی با تامین خواسته‌های آمریکا است
-https://daq1pvcuhj77l.cloudfront.net/1/adcd8aff3cca402ab0714426d4af74eb/hls/e659196c-2803-4cc4-ab09-179e14c0eb85.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/da2ff384d2684058bb67c400850826d2/306e15d1-a4f7-4f56-b5ef-1b0ba0edc27c_thumb_001_HD.jpg",سال ۲۰۲۶؛ افزایش فشار اتحادیه اروپا بر جمهوری اسلامی در کنار تداوم دیپلماسی
+https://daq1pvcuhj77l.cloudfront.net/1/da2ff384d2684058bb67c400850826d2/hls/306e15d1-a4f7-4f56-b5ef-1b0ba0edc27c.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/f30297fcfd6d410aab2789f8781afd35/22afa865-a358-42d6-8318-0d0d12830a45_thumb_001_HD.jpg",رایزنی وزیران خارجه ترکیه و عربستان سعودی درباره تحولات منطقه
-https://daq1pvcuhj77l.cloudfront.net/1/f30297fcfd6d410aab2789f8781afd35/hls/22afa865-a358-42d6-8318-0d0d12830a45.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/6f86488b52d741f0b4562ec0fd473222/fc80e780-0cf6-4d9c-9b12-b571a5a61ab8_thumb_001_HD.jpg",حسین علیزاده: احتمال اقدام نظامی علیه جمهوری اسلامی افزایش یافته است
+https://daq1pvcuhj77l.cloudfront.net/1/6f86488b52d741f0b4562ec0fd473222/hls/fc80e780-0cf6-4d9c-9b12-b571a5a61ab8.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/e1fbb0086d9948768ef466d985902eff/df5ba893-2087-4246-887d-9721b549ad5c_thumb_001_HD.jpg",تجمع ایرانیان مقیم ایتالیا در میلان علیه اعدام در ایران
-https://daq1pvcuhj77l.cloudfront.net/1/e1fbb0086d9948768ef466d985902eff/hls/df5ba893-2087-4246-887d-9721b549ad5c.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/3121b9356a1f4d0c89cbf11d4a9297d7/e9ef90f7-c796-4d01-8ecb-825590eb9405_thumb_001_HD.jpg",تشدید بحران معیشت در ایران در پی ناکارآمدی جمهوری اسلامی
+https://daq1pvcuhj77l.cloudfront.net/1/3121b9356a1f4d0c89cbf11d4a9297d7/hls/e9ef90f7-c796-4d01-8ecb-825590eb9405.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/b2b16cd773a141bb9e0791464a8e4cff/649c3b80-5132-4238-8c7f-9662176edb81_thumb_001_HD.jpg",نقش آب‌های مالزی در انتقال نفت تحریم‌شده جمهوری اسلامی به چین
-https://daq1pvcuhj77l.cloudfront.net/1/b2b16cd773a141bb9e0791464a8e4cff/hls/649c3b80-5132-4238-8c7f-9662176edb81.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a1cc67a82b484785bd79f4225b2c869a/22225f5e-0ded-4783-a129-5954499d3221_thumb_001_HD.jpg",سیامک آرام: احتمال رویارویی نظامی آمریکا و جمهوری اسلامی افزایش یافته است
+https://daq1pvcuhj77l.cloudfront.net/1/a1cc67a82b484785bd79f4225b2c869a/hls/22225f5e-0ded-4783-a129-5954499d3221.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/acb1f7bffa184deabfc7792d5bbcd613/09984aa9-f7db-4631-9fc6-d292ece32f82_thumb_001_HD.jpg",سیامک آرام: خوش‌بینی ترامپ به توافق با جمهوری اسلامی چندان واقع‌بینانه نیست
-https://daq1pvcuhj77l.cloudfront.net/1/acb1f7bffa184deabfc7792d5bbcd613/hls/09984aa9-f7db-4631-9fc6-d292ece32f82.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/53c50ca6d99b4a1a971c7c7bcc700222/22bba3bd-1ac0-462a-8b75-8463e3bdfb71_thumb_001_HD.jpg",سال ۲۰۲۶ در روابط تهران و پاریس؛ از اعتراضات تا اتهام حملات سایبری
+https://daq1pvcuhj77l.cloudfront.net/1/53c50ca6d99b4a1a971c7c7bcc700222/hls/22bba3bd-1ac0-462a-8b75-8463e3bdfb71.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/533c1ad4fced4087af56d85734772289/4d7655a8-c6d0-4b77-b580-7a81dfee9512_thumb_001_HD.jpg",واکنش جمهوری اسلامی به گسترش مأموریت دریایی کره جنوبی در تنگه هرمز
-https://daq1pvcuhj77l.cloudfront.net/1/533c1ad4fced4087af56d85734772289/hls/4d7655a8-c6d0-4b77-b580-7a81dfee9512.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/7f6d091176e349fea56a040a723ca54d/6366e569-9822-483b-bc10-99921524977b_thumb_001_HD.jpg",پگاه بنی‌هاشمی: نبود اقدام عملی بین‌المللی به ادامه اعدام‌ها در ایران کمک کرده است
+https://daq1pvcuhj77l.cloudfront.net/1/7f6d091176e349fea56a040a723ca54d/hls/6366e569-9822-483b-bc10-99921524977b.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/8c6a05032ab14e828206d943a1f6171b/9f3d934d-c10c-4d27-bec8-6d9092290bd4_thumb_001_HD.jpg",اخبار بامدادی | چهارشنبه ۹ دی
-https://daq1pvcuhj77l.cloudfront.net/1/8c6a05032ab14e828206d943a1f6171b/hls/9f3d934d-c10c-4d27-bec8-6d9092290bd4.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/e66735d1d84746a48d88d859c2daae6f/19af0cec-c7ec-436b-a8b9-ee1cac74bb84_thumb_001_HD.jpg",اخبار بامدادی | پنجشنبه ۱۰ دی
+https://daq1pvcuhj77l.cloudfront.net/1/e66735d1d84746a48d88d859c2daae6f/hls/19af0cec-c7ec-436b-a8b9-ee1cac74bb84.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/82bffaca65554f928bda1b3faa5ca74a/62038c09-3193-4fb1-9cc4-b83ec920f057_thumb_001_HD.jpg",امیر گیتی: بررسی آمریکا درباره همکاری تسلیحاتی جمهوری اسلامی و کوبا ادامه دارد
-https://daq1pvcuhj77l.cloudfront.net/1/82bffaca65554f928bda1b3faa5ca74a/hls/62038c09-3193-4fb1-9cc4-b83ec920f057.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/127ffcb39af34cb5908d0093d2dcf859/75f254ed-7a5f-4062-85b1-974c5217d97a_thumb_001_HD.jpg",امیر گیتی: ترامپ برای آغاز حملات احتمالی به جمهوری اسلامی دست بازتری دارد
+https://daq1pvcuhj77l.cloudfront.net/1/127ffcb39af34cb5908d0093d2dcf859/hls/75f254ed-7a5f-4062-85b1-974c5217d97a.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/ec671aefc93945c5a4bace315403bd9a/8fce4e9d-8241-40fe-b3b5-0f149d9879be_thumb_001_HD.jpg",رضا عرب: تغییر دولت اسرائیل به هماهنگی بیشتر با آمریکا درباره جمهوری اسلامی انجامید
-https://daq1pvcuhj77l.cloudfront.net/1/ec671aefc93945c5a4bace315403bd9a/hls/8fce4e9d-8241-40fe-b3b5-0f149d9879be.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/e17d7124945b40b8843f11d8fff057ac/1c5854ce-3df0-4fca-b1ac-426424c3d855_thumb_001_HD.jpg",شایان سمیعی: ارزیابی سیا همه ابعاد تهدید احتمالی از خاک کوبا را پوشش نمی‌دهد
+https://daq1pvcuhj77l.cloudfront.net/1/e17d7124945b40b8843f11d8fff057ac/hls/1c5854ce-3df0-4fca-b1ac-426424c3d855.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/229b94d13dd14d51a9cbb63c5da9aff3/a4ddee26-9e44-4447-bf61-4350088d85cf_thumb_001_HD.jpg",هند حمله به کشتی تجاری در تنگه هرمز را به‌شدت محکوم کرد
-https://daq1pvcuhj77l.cloudfront.net/1/229b94d13dd14d51a9cbb63c5da9aff3/hls/a4ddee26-9e44-4447-bf61-4350088d85cf.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/4728868013b74358a8bff4072734fef2/76cf7de3-7b83-4e3b-8115-b501b50b0a7b_thumb_001_HD.jpg",هوشنگ حسن‌یاری: خروج اس‌۴۰۰ تاثیر جدی بر روابط ترکیه و روسیه نمی‌گذارد
+https://daq1pvcuhj77l.cloudfront.net/1/4728868013b74358a8bff4072734fef2/hls/76cf7de3-7b83-4e3b-8115-b501b50b0a7b.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/259c57fafd1d414d89f752b0f9b91a56/b6756d93-21a6-4728-af61-daf46ed919a2_thumb_001_HD.jpg",توافق نخست‌وزیر عراق و کتائب حزب‌الله بر سر تحویل سلاح و ادغام نیروها در ارتش
-https://daq1pvcuhj77l.cloudfront.net/1/259c57fafd1d414d89f752b0f9b91a56/hls/b6756d93-21a6-4728-af61-daf46ed919a2.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/9b350f9aaed94f96ba406027bcc457ab/1904dd11-32e1-4035-9a21-3fa0eff44651_thumb_001_HD.jpg",اختلاف ارزیابی نهادهای اطلاعاتی آمریکا با ترامپ درباره توان نظامی جمهوری اسلامی
+https://daq1pvcuhj77l.cloudfront.net/1/9b350f9aaed94f96ba406027bcc457ab/hls/1904dd11-32e1-4035-9a21-3fa0eff44651.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/e6786df5176b489c9c0948ee37f42b4c/51763753-16c8-41e4-864e-f4194c0cd0f8_thumb_001_HD.jpg",هشدار زلنسکی درباره حمله گسترده روسیه به زیرساخت‌های حیاتی اوکراین
-https://daq1pvcuhj77l.cloudfront.net/1/e6786df5176b489c9c0948ee37f42b4c/hls/51763753-16c8-41e4-864e-f4194c0cd0f8.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/76ef0d64852c42b08cf1a29d03dfb003/1b32c3f8-ac7e-47d4-9614-dab805d6404c_thumb_001_HD.jpg",رضا عرب: تهدیدهای جمهوری اسلامی کشورهای عربی را به آمریکا نزدیک‌تر می‌کند
+https://daq1pvcuhj77l.cloudfront.net/1/76ef0d64852c42b08cf1a29d03dfb003/hls/1b32c3f8-ac7e-47d4-9614-dab805d6404c.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/42af224a251749cc813913c8c6447394/2f2f2d8e-0d36-4ddf-a7fb-f360adcffa30_thumb_001_HD.jpg",چالش آمریکا و اسرائیل برای مهار بلندمدت جمهوری اسلامی
-https://daq1pvcuhj77l.cloudfront.net/1/42af224a251749cc813913c8c6447394/hls/2f2f2d8e-0d36-4ddf-a7fb-f360adcffa30.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/35c95897fcc44028a686dc5d99eb7b28/4b0b98e4-ac7c-40d0-b69c-24a88f8faff4_thumb_001_HD.jpg",سرخط خبرهای پنجشنبه ۱۰ دی
+https://daq1pvcuhj77l.cloudfront.net/1/35c95897fcc44028a686dc5d99eb7b28/hls/4b0b98e4-ac7c-40d0-b69c-24a88f8faff4.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/7372a66e6d174fd58f791fcc07a02bd9/bb952b3d-b9d7-4894-bbed-eb2889f322b2_thumb_001_HD.jpg",شهرام خلدی: آمریکا نمی‌تواند خطر حمله از خاک کوبا به فلوریدا را دست‌کم بگیرد
-https://daq1pvcuhj77l.cloudfront.net/1/7372a66e6d174fd58f791fcc07a02bd9/hls/bb952b3d-b9d7-4894-bbed-eb2889f322b2.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/c837ae3917d94805959c6f7cf69195ad/60dcc79f-f050-4a3c-88b1-bd118d0bbdc3_thumb_001_HD.jpg",جانان از مشهد: «مهم‌ترین چیزی که امسال از دست دادیم زندگی بود؛ انسان موندن سخت شده»
+https://daq1pvcuhj77l.cloudfront.net/1/c837ae3917d94805959c6f7cf69195ad/hls/60dcc79f-f050-4a3c-88b1-bd118d0bbdc3.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/9d2d53862de0484c994b3d20335d8807/d70abc43-6ebc-49fb-a5e2-73ab6aa254cb_thumb_001_HD.jpg",سرخط خبرهای چهارشنبه ۹ دی
-https://daq1pvcuhj77l.cloudfront.net/1/9d2d53862de0484c994b3d20335d8807/hls/d70abc43-6ebc-49fb-a5e2-73ab6aa254cb.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/a183a375c94341558e2b1d194fd29d2e/18495872-2008-4a8e-90b9-8c6b47171a7e_thumb_001_HD.jpg",مهرداد از تهران: «ما ایرانی‌ها بعد از دی ماه پارسال یکی شدیم و به هم خیلی نزدیکتریم»
+https://daq1pvcuhj77l.cloudfront.net/1/a183a375c94341558e2b1d194fd29d2e/hls/18495872-2008-4a8e-90b9-8c6b47171a7e.m3u8
 
-#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/09bd0ddc748940ca8bd428ce463aef96/40e8f109-15f5-4735-866e-557d7dcf7d68_thumb_001_HD.jpg",«مرد تانکی تهران» که بود؟
-https://daq1pvcuhj77l.cloudfront.net/1/09bd0ddc748940ca8bd428ce463aef96/hls/40e8f109-15f5-4735-866e-557d7dcf7d68.m3u8
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/022a0d8c750f4adbb1ba00ff44921cdc/9db7321f-0551-4a9f-8697-78994d3bb16f_thumb_001_HD.jpg",گیلدخت از رشت: «مزدورهای خودشون سبزه میدون رشت رو آتیش زدن»
+https://daq1pvcuhj77l.cloudfront.net/1/022a0d8c750f4adbb1ba00ff44921cdc/hls/9db7321f-0551-4a9f-8697-78994d3bb16f.m3u8
+
+#EXTINF:-1 group-title="📹 ایران اینترنشنال VOD" tvg-logo="https://daq1pvcuhj77l.cloudfront.net/1/3cb3596fd5da4cc5ac87d84e0168c802/97faa6b3-3917-429d-bc8f-86f05adc875f_thumb_001_HD.jpg",اخبار شبانگاهی | پنجشنبه ۱۰ دی 
+https://daq1pvcuhj77l.cloudfront.net/1/3cb3596fd5da4cc5ac87d84e0168c802/hls/97faa6b3-3917-429d-bc8f-86f05adc875f.m3u8
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/bpgq6mxqtftapiv8/smrxcxm48gf7vnmg.jpg",The Wildest Things Said on The Nightcap in 2026 
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50574049086_50574049191/50574049191/hf-uuid-d2fc056d-9a95-4d5f-b0b7-7b288faf44e5/50574049191_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/l5dwrgtg7y6ah7n1/5rzhihy6dbuo3ohg.jpg",FULL VIDEO: Brazos County hazardous materials fire update
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50573714460_50573714598/50573714598/hf-uuid-7d66d833-d154-4706-b3b0-ee751fcbfe21/50573714598_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/8l6c9v7jx9r0auez/zrz56qp9o3bmqyw1.jpg",FULL VIDEO: Officials provide update following hazardous materials fire in Brazos Co., Texas
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50570908606_50570908817/50570908817/hf-uuid-b8027de0-7c11-4365-af7b-07806beeb575/50570908817_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/hb6nawnc91pq5nr4/p0s89d4i1sc1pzx6.jpg",Broken elevators causing trouble for Houston senior complex
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50570496148_50570496374/50570496374/hf-uuid-bcb1629b-3080-4387-ad09-ab13210917c5/50570496374_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/l4umjii3ldw43wty/xkdxgje1zrzc3w5o.jpg",Houston weather: Warmer for New Years; weekend rain chances
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50570283008_50570283127/50570283127/hf-uuid-21d7417c-1549-4635-911a-0a2e7edff2b2/50570283127_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/q15gcs37e0hw4nlz/7e62y7vadgh0wfhw.jpg",Beauty school students lose credits, tuition after school shuts down
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50569308887_50570067642/50570067642/hf-uuid-6bb0af68-c52f-466a-a679-6dc94984e2cf/50570067642_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/d39y8ueyxq8dppid/79hw5ckcrz6fvz5j.jpg",VIEWER VIDEO: Hazardous materials fire in Brazos County
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50569265116_50569265251/50569265251/hf-uuid-5e13f6ae-02e5-4b45-92e4-b5dcf96f73d7/50569265251_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/k1ee7iqkd05upjzx/1gd7r21ny2eg6nv4.jpg",Severe weather impacts California ahead of Rose Bowl game
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50569151017_50569151160/50569151160/hf-uuid-44785ee9-2555-4a69-b8a2-83f7957b9723/50569151160_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/qaajg61wp91difui/92243n2db8bc36vl.jpg",Addressing New Years safety: DUI, gunfire, and more
+https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50567929081_50567929182/50567929182/hf-uuid-46c3e686-b542-4fb7-b2ba-938167af3f14/50567929182_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/6exwweasw9yw0kp7/7vhrq9yh1ephokmw.jpg",Woman shoots, kills ex-boyfriend in Magnolia
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50564101586_50564101924/50564101924/hf-uuid-2e0dcbfb-1986-4963-9026-0a75102e1315/50564101924_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/auud9ofk9rodxmoo/sjxu4skfao56sz26.jpg",Your Legal Questions: December 30, 2026
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50563600726_50563600852/50563600852/hf-uuid-44955d97-a279-491d-8ce6-5ad512351670/50563600852_lowres.mp4
+
+#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/eid69x81pj004ekv/5osr62u4y0ig3epb.jpg",Houston weather: Cool temperatures on Wednesday
+https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50561200393_50561200506/50561200506/hf-uuid-98605b32-9be5-4cff-87fd-6f360a815eab/50561200506_lowres.mp4
 
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/6t8ctvd3ljg6v6ak/uoo5bujg3ms1pm4c.jpg",AI, Male Podcasts &amp; Bad Decisions: Was 2026 a Fever Dream?
 https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50553390236_50554363594/50554363594/hf-uuid-fec77b1c-1652-4ec5-9254-17b35d83c97a/50554363594_lowres.mp4
@@ -13419,42 +13476,6 @@ https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_5014711
 #EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/y8nm9phb3pakcseb/gc0e1k6ymjj2d984.jpg",New Houston Rodeo rules in effect for teens in 2027
 https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50147061286_50147061624/50147061624/hf-uuid-0543f56d-91c1-43d1-94b0-76b574d71c85/50147061624_lowres.mp4
 
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/l1t0e32vui15jzx2/6vjb4jv0mygg1hin.jpg",Man accused of trying to sexually assault Kingwood jogger
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50146905664_50146905842/50146905842/hf-uuid-3e67122f-e427-4730-875a-968388494a28/50146905842_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/f6b5ozfzrd5nj2ny/1j5v00i96m9984um.jpg",Doctors find Santa Fe school shooting suspect competent for trial
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50144271240_50144271485/50144271485/hf-uuid-074d8676-48e3-4034-bb46-3de993de580f/50144271485_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/v10q66c4qind9aed/6xcbu3xm7929g7q0.jpg",FOX 26 talks with Houston Field Office Director Bret Bradford about ICE policies
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50143989715_50143989935/50143989935/hf-uuid-d00555a6-e91a-4ca4-a187-5aab41691ce3/50143989935_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/h84dio22pjh6e21d/2z9f5mzzb6gocot6.jpg",Houston weather: Sunny Thursday; watching weekend rain chances
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50143948116_50143948278/50143948278/hf-uuid-35270bac-3090-4208-99ac-f472f51bd08b/50143948278_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/a6fj7v1h336lpmo6/74uzv4s3fjk7ttuz.jpg",Understanding the latest interest rate increase
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50143190337_50143190461/50143190461/hf-uuid-cee1fd3b-2538-4114-96d7-9c2ddbdedd5f/50143190461_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/pxuk9cf787cer997/mgun6w8rhakajdlt.jpg",Potential government shutdown threatens holiday travel
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50141815555_50141815797/50141815797/hf-uuid-217bedd3-37b0-4360-80a4-06134b6041e8/50141815797_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/e6cyrek2rsj60igk/vrpefk8qrmmlrs1m.jpg",Houston Rodeo announces chaperone policy for minors
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50139095730_50139095934/50139095934/hf-uuid-bc7eaff7-d5fa-4d0c-8e73-260bfe62e9bf/50139095934_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/6q3c4alu8euti2da/o8curmc9uqxx2ro4.jpg",12 Days of Christmas: Day 1 with the Martinez-Garcia family
-https://static-clips.fox.com/proxy/fts_program/svc_hf_fts_program_prod/WM_KRIV_50138930482_50138930759/50138930759/hf-uuid-210421eb-1d48-43ae-861f-643b7c73fc53/50138930759_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/1a4j0qrlo19t8l1o/it51l2hffszacfk2.jpg",Missouri City passes new e-bike ordinance with fines
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50138233506_50138233776/50138233776/hf-uuid-744bfb90-4a1f-42c1-bb97-8f83e0a73202/50138233776_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/ek5qpn7jc5fmenbp/81j1y4d4jhk75hvb.jpg",Roku Holiday Gift Guide
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50135910033_50135910144/50135910144/hf-uuid-81d97099-2225-4c9b-b875-73571f437660/50135910144_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/pyc5f3qdfde5at4o/06hio1clq65on5bo.jpg",Houston weather: Few light showers possible Wednesday
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50134757042_50134757141/50134757141/hf-uuid-2f4056d5-56fa-4e94-b282-4a74799557d9/50134757141_lowres.mp4
-
-#EXTINF:-1 group-title="📺 Fox 26 Houston VOD" tvg-logo="https://static-media.fox.com/fmcv3/prod/fts/vkzlypu4i16nkun7/01p516y7x0dnbgc9.jpg",GOVT SHUTDOWN: 2 DAYS | D.C. Daily
-https://static-clips.fox.com/proxy/fts_clip/svc_hf_fts_clip_prod/WM_KRIV_50134654791_50134751496/50134751496/hf-uuid-8140dd40-94c2-4a14-b872-9440912d5b2d/50134751496_lowres.mp4
-
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -14300,15 +14321,6 @@ https://slonehls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://sltwohls.wns.live/hls/stream.m3u8
-
-#EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/LctanF8.png" tvg-id="AFNTV.ir@SD",AFN TV (720p)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/AbrHI7K.png" tvg-id="PMC.ae@SD",PMC (1080p)
 #EXTVLCOPT:network-caching=2000
